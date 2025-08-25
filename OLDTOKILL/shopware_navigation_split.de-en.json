@@ -1,0 +1,99 @@
+{
+  "salesChannels": [
+    { "key": "storefront", "name": "Default Storefront", "languages": ["de-DE", "en-GB"] }
+  ],
+  "trees": {
+    "main": {
+      "key": "Main Navigation",
+      "root": {
+        "name_de": "Root",
+        "name_en": "Root",
+        "slug_de": "",
+        "slug_en": "",
+        "menu": "main",
+        "salesChannels": ["storefront"],
+        "children": [
+          {
+            "name_de": "Produkte",
+            "name_en": "Products",
+            "slug_de": "produkte",
+            "slug_en": "products",
+            "menu": "main",
+            "salesChannels": ["storefront"],
+            "metaTitle_de": "Produkte | TRIOTRONIK B2B Shop",
+            "metaTitle_en": "Products | TRIOTRONIK B2B Shop",
+            "metaDescription_de": "Kaufen Sie Produkte online. Verfügbarkeit, Staffelpreise und schnelle Lieferung.",
+            "metaDescription_en": "Buy products online. Availability, volume pricing and fast delivery.",
+            "description_de": "Einstiegsseite für alle Produktkategorien.",
+            "description_en": "Entry page for all product categories.",
+            "cmsPageId": "{{cms:products}}",
+            "children": [
+              { "name_de": "Glasfaser / FTTx", "name_en": "Fiber / FTTx", "slug_de": "glasfaser-fttx", "slug_en": "fiber-fttx", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "Glasfaser / FTTx | TRIOTRONIK", "metaTitle_en": "Fiber / FTTx | TRIOTRONIK", "metaDescription_de": "LWL Kabel, Patchkabel, Kupplungen, Spleißboxen, Werkzeuge.", "metaDescription_en": "Fiber cables, patch cords, couplers, splice boxes, tools.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:fiber-fttx}}",
+                "children": [
+                  { "name_de": "LWL Kabel", "name_en": "Fiber Cables", "slug_de": "lwl-kabel", "slug_en": "fiber-cables", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "LWL Kabel | TRIOTRONIK", "metaTitle_en": "Fiber Cables | TRIOTRONIK", "metaDescription_de": "Singlemode und Multimode LWL Kabel.", "metaDescription_en": "Singlemode and multimode fiber cables.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:fiber-cables}}" },
+                  { "name_de": "Kupplungen", "name_en": "Couplers", "slug_de": "kupplungen", "slug_en": "couplers", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "Kupplungen | TRIOTRONIK", "metaTitle_en": "Couplers | TRIOTRONIK", "metaDescription_de": "LC, SC, ST, MPO/MTP Kupplungen.", "metaDescription_en": "LC, SC, ST, MPO/MTP couplers.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:couplers}}" },
+                  { "name_de": "LWL Patchkabel", "name_en": "Fiber Patch Cords", "slug_de": "lwl-patchkabel", "slug_en": "fiber-patch-cords", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "LWL Patchkabel | TRIOTRONIK", "metaTitle_en": "Fiber Patch Cords | TRIOTRONIK", "metaDescription_de": "SM/MM Patchkabel, diverse Steckertypen.", "metaDescription_en": "SM/MM patch cords, various connectors.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:fiber-patch-cords}}" },
+                  { "name_de": "Pigtails", "name_en": "Pigtails", "slug_de": "pigtails", "slug_en": "pigtails", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "Pigtails | TRIOTRONIK", "metaTitle_en": "Pigtails | TRIOTRONIK", "metaDescription_de": "Pigtails für Spleißarbeiten.", "metaDescription_en": "Pigtails for splicing.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:pigtails}}" },
+                  { "name_de": "Spleißboxen", "name_en": "Splice Boxes", "slug_de": "spleissboxen", "slug_en": "splice-boxes", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "Spleißboxen | TRIOTRONIK", "metaTitle_en": "Splice Boxes | TRIOTRONIK", "metaDescription_de": "19\" und Wandgehäuse.", "metaDescription_en": "19\" and wall enclosures.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:splice-boxes}}" },
+                  { "name_de": "Werkzeuge", "name_en": "Tools", "slug_de": "werkzeuge", "slug_en": "tools", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "Werkzeuge | TRIOTRONIK", "metaTitle_en": "Tools | TRIOTRONIK", "metaDescription_de": "Spleiß- und Messwerkzeuge.", "metaDescription_en": "Splicing and testing tools.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:tools}}" },
+                  { "name_de": "Medienkonverter", "name_en": "Media Converters", "slug_de": "medienkonverter", "slug_en": "media-converters", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "Medienkonverter | TRIOTRONIK", "metaTitle_en": "Media Converters | TRIOTRONIK", "metaDescription_de": "Kupfer-zu-Glasfaser Konverter.", "metaDescription_en": "Copper-to-fiber converters.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:media-converters}}" },
+                  { "name_de": "SFPs / XFPs", "name_en": "SFPs / XFPs", "slug_de": "sfps-xfps", "slug_en": "sfps-xfps", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "SFPs / XFPs | TRIOTRONIK", "metaTitle_en": "SFPs / XFPs | TRIOTRONIK", "metaDescription_de": "Transceiver-Module in allen Geschwindigkeiten.", "metaDescription_en": "Transceiver modules across all speeds.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:sfps-xfps}}" }
+                ]
+              },
+              { "name_de": "Verkabelung", "name_en": "Structured Cabling", "slug_de": "verkabelung", "slug_en": "structured-cabling", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "Verkabelung | TRIOTRONIK", "metaTitle_en": "Structured Cabling | TRIOTRONIK", "metaDescription_de": "Kupferverkabelung, Panele, Dosen, Schränke.", "metaDescription_en": "Copper cabling, panels, outlets, cabinets.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:structured-cabling}}",
+                "children": []
+              },
+              { "name_de": "Wireless", "name_en": "Wireless", "slug_de": "wireless", "slug_en": "wireless", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "Wireless | TRIOTRONIK", "metaTitle_en": "Wireless | TRIOTRONIK", "metaDescription_de": "Indoor/Outdoor WLAN, Antennen, Richtfunk.", "metaDescription_en": "Indoor/Outdoor WLAN, antennas, microwave.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:wireless}}", "children": [] },
+              { "name_de": "Aktive Komponenten", "name_en": "Active Components", "slug_de": "aktive-komponenten", "slug_en": "active-components", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "Aktive Komponenten | TRIOTRONIK", "metaTitle_en": "Active Components | TRIOTRONIK", "metaDescription_de": "Switches, Router, PoE, xPON/VDSL.", "metaDescription_en": "Switches, routers, PoE, xPON/VDSL.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:active-components}}", "children": [] },
+              { "name_de": "Video‑Sicherheits‑Systeme", "name_en": "Video Security Systems", "slug_de": "video-sicherheits-systeme", "slug_en": "video-security-systems", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "Video‑Sicherheits‑Systeme | TRIOTRONIK", "metaTitle_en": "Video Security Systems | TRIOTRONIK", "metaDescription_de": "IP/Analog Kameras, NVR/DVR, Zubehör.", "metaDescription_en": "IP/analog cameras, NVR/DVR, accessories.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:video-security}}", "children": [] },
+              { "name_de": "Neuheiten", "name_en": "New In", "slug_de": "neuheiten", "slug_en": "new", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "Neuheiten | TRIOTRONIK", "metaTitle_en": "New In | TRIOTRONIK", "metaDescription_de": "Neu hinzugefügte Produkte.", "metaDescription_en": "Newly added products.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:new}}" },
+              { "name_de": "Sale", "name_en": "Sale", "slug_de": "sale", "slug_en": "sale", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "Sale | TRIOTRONIK", "metaTitle_en": "Sale | TRIOTRONIK", "metaDescription_de": "Reduzierte Produkte und Abverkauf.", "metaDescription_en": "Discounted and clearance items.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:sale}}" },
+              { "name_de": "Bundles & Kits", "name_en": "Bundles & Kits", "slug_de": "bundles-kits", "slug_en": "bundles-kits", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "Bundles & Kits | TRIOTRONIK", "metaTitle_en": "Bundles & Kits | TRIOTRONIK", "metaDescription_de": "Vorkonfigurierte Sets für häufige Projekte.", "metaDescription_en": "Preconfigured sets for common projects.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:bundles-kits}}" }
+            ]
+          },
+          { "name_de": "Marken", "name_en": "Brands", "slug_de": "marken", "slug_en": "brands", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "Marken | TRIOTRONIK", "metaTitle_en": "Brands | TRIOTRONIK", "metaDescription_de": "A–Z Markenübersicht und Brand-Seiten.", "metaDescription_en": "A–Z brand index and brand pages.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:brands}}" },
+          { "name_de": "Lösungen / Projekte", "name_en": "Solutions / Projects", "slug_de": "loesungen-projekte", "slug_en": "solutions-projects", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "Lösungen & Projekte | TRIOTRONIK", "metaTitle_en": "Solutions & Projects | TRIOTRONIK", "metaDescription_de": "Nach Branche und Use Case einkaufen.", "metaDescription_en": "Shop by industry and use case.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:solutions-projects}}" },
+          { "name_de": "Business", "name_en": "Business", "slug_de": "business", "slug_en": "business", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "Business | TRIOTRONIK", "metaTitle_en": "Business | TRIOTRONIK", "metaDescription_de": "Schnellbestellung, RFQ, Reorder, Merklisten.", "metaDescription_en": "Quick Order, RFQ, Reorder, Saved Lists.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:business}}" },
+          { "name_de": "Support", "name_en": "Support", "slug_de": "support", "slug_en": "support", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "Support | TRIOTRONIK", "metaTitle_en": "Support | TRIOTRONIK", "metaDescription_de": "FAQ, Downloads, RMA, Kontakt.", "metaDescription_en": "FAQ, downloads, RMA, contact.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:support}}" },
+          { "name_de": "Unternehmen", "name_en": "Company", "slug_de": "unternehmen", "slug_en": "company", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "Unternehmen | TRIOTRONIK", "metaTitle_en": "Company | TRIOTRONIK", "metaDescription_de": "Über uns, Karriere, News.", "metaDescription_en": "About us, careers, news.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:company}}" },
+          { "name_de": "Ressourcen", "name_en": "Resources", "slug_de": "ressourcen", "slug_en": "resources", "menu": "main", "salesChannels": ["storefront"], "metaTitle_de": "Ressourcen | TRIOTRONIK", "metaTitle_en": "Resources | TRIOTRONIK", "metaDescription_de": "Wissensdatenbank, Tutorials, Referenzen.", "metaDescription_en": "Knowledge base, tutorials, references.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:resources}}" }
+        ]
+      }
+    },
+    "service": {
+      "key": "Service Menu",
+      "root": {
+        "name_de": "Service",
+        "name_en": "Service",
+        "slug_de": "service-menu",
+        "slug_en": "service-menu",
+        "menu": "service",
+        "salesChannels": ["storefront"],
+        "children": [
+          { "name_de": "Legal", "name_en": "Legal", "slug_de": "legal", "slug_en": "legal", "menu": "service", "salesChannels": ["storefront"], "metaTitle_de": "Rechtliches | TRIOTRONIK", "metaTitle_en": "Legal | TRIOTRONIK", "metaDescription_de": "Impressum, Datenschutz, AGB.", "metaDescription_en": "Imprint, privacy, terms.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:legal}}" },
+          { "name_de": "Versand & Zahlung", "name_en": "Shipping & Payment", "slug_de": "versand-zahlung", "slug_en": "shipping-payment", "menu": "service", "salesChannels": ["storefront"], "metaTitle_de": "Versand & Zahlung | TRIOTRONIK", "metaTitle_en": "Shipping & Payment | TRIOTRONIK", "metaDescription_de": "Lieferzeiten, Spediteur, Zahlungsarten.", "metaDescription_en": "Delivery times, carriers, payment methods.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:shipping-payment}}" },
+          { "name_de": "Kontakt", "name_en": "Contact", "slug_de": "kontakt", "slug_en": "contact", "menu": "service", "salesChannels": ["storefront"], "metaTitle_de": "Kontakt | TRIOTRONIK", "metaTitle_en": "Contact | TRIOTRONIK", "metaDescription_de": "So erreichen Sie uns.", "metaDescription_en": "How to reach us.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:contact}}" }
+        ]
+      }
+    },
+    "footer": {
+      "key": "Footer",
+      "root": {
+        "name_de": "Footer",
+        "name_en": "Footer",
+        "slug_de": "footer",
+        "slug_en": "footer",
+        "menu": "footer",
+        "salesChannels": ["storefront"],
+        "children": [
+          { "name_de": "Shop", "name_en": "Shop", "slug_de": "shop", "slug_en": "shop", "menu": "footer", "salesChannels": ["storefront"], "metaTitle_de": "Shop | TRIOTRONIK", "metaTitle_en": "Shop | TRIOTRONIK", "metaDescription_de": "Schnelleinstieg in Kategorien und Marken.", "metaDescription_en": "Quick access to categories and brands.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:footer-shop}}" },
+          { "name_de": "Support", "name_en": "Support", "slug_de": "support", "slug_en": "support", "menu": "footer", "salesChannels": ["storefront"], "metaTitle_de": "Support | TRIOTRONIK", "metaTitle_en": "Support | TRIOTRONIK", "metaDescription_de": "Hilfe, RMA, Downloads.", "metaDescription_en": "Help, RMA, downloads.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:footer-support}}" },
+          { "name_de": "Unternehmen", "name_en": "Company", "slug_de": "unternehmen", "slug_en": "company", "menu": "footer", "salesChannels": ["storefront"], "metaTitle_de": "Unternehmen | TRIOTRONIK", "metaTitle_en": "Company | TRIOTRONIK", "metaDescription_de": "Über uns, Karriere, Presse.", "metaDescription_en": "About us, careers, press.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:footer-company}}" },
+          { "name_de": "Recht", "name_en": "Legal", "slug_de": "recht", "slug_en": "legal", "menu": "footer", "salesChannels": ["storefront"], "metaTitle_de": "Recht | TRIOTRONIK", "metaTitle_en": "Legal | TRIOTRONIK", "metaDescription_de": "Impressum, Datenschutz, AGB, Cookies.", "metaDescription_en": "Imprint, privacy, terms, cookies.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:footer-legal}}" },
+          { "name_de": "Ressourcen", "name_en": "Resources", "slug_de": "ressourcen", "slug_en": "resources", "menu": "footer", "salesChannels": ["storefront"], "metaTitle_de": "Ressourcen | TRIOTRONIK", "metaTitle_en": "Resources | TRIOTRONIK", "metaDescription_de": "Guides, Tutorials, Referenzen.", "metaDescription_en": "Guides, tutorials, references.", "description_de": "", "description_en": "", "cmsPageId": "{{cms:footer-resources}}" }
+        ]
+      }
+    }
+  }
+}
+

@@ -1,0 +1,1101 @@
+/*!
+ * TRIOTRONIK Styleguide - Optimized
+ * ---------------------------------
+ * Version:        2.0.0
+ * Author:         Markus Meixner
+ * Contact:        m.meixner@triotronik.com
+ * Last Updated:   2025-08-11
+ *
+ * Bootstrap 5.3.x optimized design system for TRIOTRONIK GmbH
+ * Clean, modular, and maintainable approach
+ *
+ * Bootstrap Version: 5.3.2
+ * https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css
+ */
+
+/* ==========================================================================
+   CSS Custom Properties (Design Tokens)
+   ========================================================================== */
+
+:root {
+  /* Brand Colors */
+  --tt-primary: #003056;
+  --tt-accent: #76b82a;
+  --tt-white: #ffffff;
+  --tt-black: #000000;
+  --tt-text: #061E35;
+  --tt-bg: #ffffff;
+  --tt-border: #dee2e6;
+  --tt-muted: #6c757d;
+  
+  /* Status/variant tokens (toasts, badges, etc.) */
+  --tt-success-bg: #0f5132;
+  --tt-success-fg: #ffffff;
+  --tt-success-border: #0c3f26;
+  --tt-info-bg: #0b5ed7;
+  --tt-info-fg: #ffffff;
+  --tt-info-border: #0a53be;
+  --tt-warning-bg: #664d03;
+  --tt-warning-fg: #ffffff;
+  --tt-warning-border: #4f3b02;
+  --tt-danger-bg: #842029;
+  --tt-danger-fg: #ffffff;
+  --tt-danger-border: #6a1a21;
+  /* Neutral dark mode (for neutral toast variant) */
+  --tt-neutral-dark-bg: #111827;
+  --tt-neutral-dark-fg: #e5e7eb;
+  --tt-neutral-dark-border: #334155;
+  
+  /* Bootstrap Compatibility - RGB values for primary color */
+  --bs-primary: var(--tt-primary);
+  --bs-primary-rgb: 0, 48, 86;
+  
+  /* Business Unit Colors */
+  --tt-academy: #F59C00;
+  --tt-academy-purple: #9e1981;
+  --tt-distribution: #76b82a;
+  --tt-technologies: #16bae7;
+  --tt-technologies-dark: #006eb7;
+  
+  /* Typography */
+  --tt-font-primary: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --tt-font-secondary: 'Fira Sans', 'Segoe UI', sans-serif;
+  --tt-font-print: Georgia, 'Times New Roman', serif;
+  
+  /* Spacing & Layout */
+  --tt-sidebar-width: 280px;
+  --tt-border-radius: 0;
+  
+  /* Transitions */
+  --tt-transition: 0.3s ease;
+  --tt-transition-fast: 0.15s ease;
+  
+  /* Z-Index Scale (aligned to Bootstrap 5) */
+  --tt-z-sticky: 1020;          /* sticky */
+  --tt-z-fixed: 1030;           /* fixed */
+  --tt-z-sidebar: 1030;         /* custom sidebar uses fixed layer */
+  --tt-z-overlay: 1040;         /* local overlays within sidebar/header */
+  --tt-z-offcanvas: 1500;       /* offcanvas */
+  --tt-z-backdrop: 2000;        /* modal-backdrop (raised above any site UI) */
+  --tt-z-modal: 2050;           /* modal */
+  --tt-z-popover: 2100;         /* popover */
+  --tt-z-tooltip: 2110;         /* tooltip */
+  --tt-z-toast: 2120;           /* toast */
+  
+  /* Map to Bootstrap CSS variables to avoid stacking conflicts */
+  --bs-modal-zindex: var(--tt-z-modal);
+  --bs-backdrop-zindex: var(--tt-z-backdrop);
+  --bs-tooltip-zindex: var(--tt-z-tooltip);
+  --bs-popover-zindex: var(--tt-z-popover);
+  --bs-offcanvas-zindex: var(--tt-z-offcanvas);
+  --bs-toast-zindex: var(--tt-z-toast);
+  
+  /* Form Controls */
+  --tt-input-bg: #ffffff;
+  --tt-input-border: #ced4da;
+  --tt-input-text: #003056;
+  --tt-input-focus: #76b82a;
+  --tt-input-placeholder: #adb5bd;
+  --tt-error: #dc3545;
+}
+
+/* Dark Mode Overrides */
+body.dark-mode {
+  --tt-bg: #061e35;
+  --tt-text: #f8f9fa;
+  --tt-border: #2c3e50;
+  --tt-muted: #adb5bd;
+  --tt-input-bg: #1f2a37;
+  --tt-input-border: #3c4758;
+  --tt-input-text: #ffffff;
+  --tt-input-placeholder: #6c757d;
+  
+  /* Bootstrap Compatibility - Keep same primary color in dark mode */
+  --bs-primary: var(--tt-primary);
+  --bs-primary-rgb: 255, 255, 255;
+}
+
+/* ==========================================================================
+   Web Fonts
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Segoe UI';
+  src: url('../fonts/segoe-ui/segoe-ui.woff2') format('woff2'),
+       url('../fonts/segoe-ui/segoe-ui.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Segoe UI';
+  src: url('../fonts/segoe-ui/segoeui-bold.woff2') format('woff2'),
+       url('../fonts/segoe-ui/segoe-ui-bold.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Segoe UI';
+  src: url('../fonts/segoe-ui/segoe-ui-italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ==========================================================================
+   Base Typography & Layout
+   ========================================================================== */
+
+html {
+  font-size: 112.5%; /* Base: 18px = 1rem */
+}
+
+body {
+  font-family: var(--tt-font-primary);
+  font-size: 1rem;
+  line-height: 1.6;
+  font-weight: 400;
+  color: var(--tt-text);
+  background-color: var(--tt-bg);
+  transition: background-color var(--tt-transition), color var(--tt-transition);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "liga", "kern";
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--tt-font-primary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.5rem;
+  color: var(--tt-text);
+  line-height: 1.3;
+}
+
+h1 { font-size: 2.75rem; }   /* 49.5px */
+h2 { font-size: 2rem; }      /* 36px */
+h3 { font-size: 1.75rem; }   /* 31.5px */
+h4 { font-size: 1.5rem; }    /* 27px */
+h5 { font-size: 1.25rem; }   /* 22.5px */
+h6 { font-size: 1rem; }      /* 18px */
+
+.hero-section h1 {
+  color: var(--tt-white);
+}
+
+/* Typography Extensions */
+.lead {
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+small, .small {
+  font-size: 0.875rem;
+  color: var(--tt-muted);
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+blockquote {
+  border-left: 4px solid var(--tt-accent);
+  padding-left: 1rem;
+  font-style: italic;
+  color: color-mix(in srgb, var(--tt-text) 85%, var(--tt-bg) 15%);
+  opacity: 0.85;
+}
+
+/* ==========================================================================
+   Components
+   ========================================================================== */
+
+/* Section Titles */
+.section-title {
+  border-bottom: 2px solid var(--tt-text);
+  margin-bottom: 1rem;
+  padding-bottom: 0.25rem;
+}
+
+/* Color Swatches */
+.swatch {
+  width: 140px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  color: var(--tt-white);
+}
+
+.swatch-light {
+  color: var(--tt-black);
+  border: 1px solid var(--tt-border);
+}
+
+/* Logo Preview Cards */
+.logo-preview-card {
+  transition: box-shadow var(--tt-transition-fast);
+}
+
+.logo-preview-card:hover {
+  box-shadow: 0 0 0.5rem rgba(0, 0, 0, 0.1);
+}
+
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
+
+.btn {
+  border-radius: var(--tt-border-radius);
+  padding: 1rem 2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08rem;
+  font-size: 1rem;
+  line-height: 1.3;
+  transition: var(--tt-transition);
+}
+
+.btn-primary-custom {
+  background-color: var(--tt-primary);
+  color: var(--tt-white);
+  border: none;
+}
+
+.btn-primary-custom:hover {
+  background-color: color-mix(in srgb, var(--tt-primary) 80%, black);
+  color: var(--tt-white);
+}
+
+.btn-accent {
+  background-color: var(--tt-accent);
+  color: var(--tt-white);
+  border: none;
+}
+
+.btn-accent:hover {
+  background-color: color-mix(in srgb, var(--tt-accent) 80%, black);
+  color: var(--tt-white);
+}
+
+.btn-triotronik {
+  border-radius: var(--tt-border-radius);
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+}
+
+/* ==========================================================================
+   Forms
+   ========================================================================== */
+
+.form-control {
+  border-radius: var(--tt-border-radius);
+  border: 1px solid var(--tt-input-border);
+  background-color: var(--tt-input-bg);
+  color: var(--tt-input-text);
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  transition: border-color var(--tt-transition), background-color var(--tt-transition), color var(--tt-transition);
+}
+
+/* Flat, clean form wrapper (no rounded corners, no drop shadow) */
+.triotronik-form {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  border: 1px solid var(--tt-border);
+  background-color: var(--tt-bg);
+}
+
+/* Fieldset/legend for grouped controls (e.g., radios) */
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+legend {
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Error summary block for accessibility */
+.tt-error-summary {
+  border: 1px solid var(--tt-error);
+  background: color-mix(in srgb, var(--tt-error) 6%, var(--tt-bg));
+  color: var(--tt-text);
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+}
+.tt-error-summary a { text-decoration: underline; }
+.tt-error-summary.d-none { display: none !important; }
+
+}.form-control:focus {
+  border-color: var(--tt-input-focus);
+  box-shadow: none;
+  outline: 2px solid var(--tt-input-focus);
+  outline-offset: 2px;
+  background-color: var(--tt-input-bg);
+  color: var(--tt-input-text);
+}
+
+.form-control::placeholder {
+  color: var(--tt-input-placeholder);
+  font-size: 0.875rem;
+}
+
+label {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05rem;
+  color: var(--tt-input-text);
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.is-invalid {
+  border-color: var(--tt-error);
+}
+
+.invalid-feedback {
+  display: none;
+  font-size: 0.875rem;
+  color: var(--tt-error);
+  margin-top: 0.25rem;
+}
+
+/* Show error messages only when invalid */
+.was-validated .form-control:invalid ~ .invalid-feedback,
+.was-validated .form-select:invalid ~ .invalid-feedback,
+.was-validated .form-check-input:invalid ~ .invalid-feedback,
+.is-invalid ~ .invalid-feedback,
+.tt-field-invalid .invalid-feedback {
+  display: block;
+}
+
+/* Group/field invalid styling */
+.tt-field-invalid .form-check-input,
+.form-control.is-invalid,
+.form-select.is-invalid {
+  border-color: var(--tt-error);
+}
+
+/* Accessible focus styles (flat, no glow) */
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+  box-shadow: none;
+  outline: 2px solid var(--tt-input-focus);
+  outline-offset: 2px;
+}
+
+.is-valid {
+  border-color: var(--tt-input-focus);
+}
+
+/* ==========================================================================
+   Cards
+   ========================================================================== */
+
+.card {
+  border-radius: var(--tt-border-radius);
+  border: 1px solid var(--tt-border);
+  transition: transform var(--tt-transition);
+  background-color: var(--tt-bg);
+  color: var(--tt-text);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* ==========================================================================
+   Layout - Sidebar & Navigation
+   ========================================================================== */
+
+.sidebar {
+  width: var(--tt-sidebar-width);
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background-color: var(--tt-primary);
+  color: var(--tt-white);
+  display: flex;
+  flex-direction: column;
+  z-index: var(--tt-z-sidebar);
+  font-family: var(--tt-font-primary);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2rem;
+  font-weight: 600;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "liga", "kern";
+}
+
+.sidebar-logo {
+  position: sticky;
+  top: 0;
+  background-color: var(--tt-primary);
+  padding: 1rem;
+  z-index: var(--tt-z-overlay);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-nav {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 1rem;
+}
+
+.sidebar-nav a {
+  color: var(--tt-white);
+  text-decoration: none;
+  display: block;
+  margin: 0.5rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: color var(--tt-transition);
+}
+
+.sidebar-nav .nav-link {
+  text-transform: none;
+  font-size: 0.9rem;
+  font-weight: 400;
+  margin: 0.25rem 0;
+  padding-left: 0.75rem;
+  color: var(--tt-white);
+  border-left: 2px solid transparent;
+  transition: border-color var(--tt-transition), color var(--tt-transition);
+}
+
+.sidebar-nav .nav-link:hover,
+.sidebar-nav .nav-link.active {
+  color: var(--tt-accent);
+  border-left-color: var(--tt-accent);
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  color: var(--tt-accent);
+}
+
+.sidebar a.active {
+  font-weight: bold;
+}
+
+.sidebar-toggle {
+  background: none;
+  border: none;
+  color: var(--tt-white);
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.2rem;
+  text-transform: uppercase;
+  padding: 0.5rem 0;
+  margin: 0.5rem 0;
+  cursor: pointer;
+}
+
+.sidebar-toggle:focus {
+  outline: none;
+}
+
+.sidebar-toggler {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: var(--tt-z-fixed);
+  background-color: var(--tt-primary);
+  color: var(--tt-white);
+  border: none;
+  padding: 0.5rem 1rem;
+  font-size: 1.5rem;
+  border-radius: var(--tt-border-radius);
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: background-color var(--tt-transition);
+}
+
+.sidebar-toggler:hover {
+  background-color: color-mix(in srgb, var(--tt-primary) 80%, white);
+}
+
+.toggle-icon {
+  transition: transform var(--tt-transition);
+}
+
+.sidebar-toggle[aria-expanded="true"] .toggle-icon {
+  transform: rotate(180deg);
+}
+
+.main-content {
+  margin-left: var(--tt-sidebar-width);
+  padding: 2rem;
+}
+
+/* ==========================================================================
+   Business Unit Gradients
+   ========================================================================== */
+
+.bg-triotronik-gradient {
+  background: linear-gradient(46deg, var(--tt-primary) 20%, var(--tt-accent) 80%);
+  color: var(--tt-white);
+}
+
+.bg-academy-gradient {
+  background: linear-gradient(46deg, var(--tt-academy-purple) 20%, var(--tt-academy) 80%);
+  color: var(--tt-white);
+}
+
+.bg-distribution-gradient {
+  background: linear-gradient(46deg, var(--tt-primary) 20%, var(--tt-distribution) 80%);
+  color: var(--tt-white);
+}
+
+.bg-technologies-gradient {
+  background: linear-gradient(46deg, var(--tt-technologies-dark) 20%, var(--tt-technologies) 80%);
+  color: var(--tt-white);
+}
+
+/* Gradient button hover effects */
+.btn.bg-academy-gradient:hover,
+.btn.bg-distribution-gradient:hover,
+.btn.bg-technologies-gradient:hover {
+  filter: brightness(1.1);
+}
+
+/* ==========================================================================
+   Utility Classes
+   ========================================================================== */
+
+.text-uppercase {
+  text-transform: uppercase;
+}
+
+.no-padding {
+  padding: 0;
+}
+
+.text-accent {
+  color: var(--tt-accent);
+}
+
+.text-primary {
+  color: var(--tt-primary);
+}
+
+.bg-primary-custom {
+  background-color: var(--tt-primary);
+  color: var(--tt-white);
+}
+
+.bg-accent {
+  background-color: var(--tt-accent);
+  color: var(--tt-white);
+}
+
+.fw-bold {
+  font-weight: 600;
+}
+
+/* Video overlay for hero sections */
+.tt_video-bitmap {
+  width: 100%;
+  filter: grayscale(100%) contrast(1.2) brightness(0.6) saturate(1) sepia(1);
+}
+
+.bg-triotronik {
+  background: linear-gradient(46deg, rgba(0, 48, 86, 0.8) 20%, rgba(118, 184, 42, 0.8) 80%);
+  mix-blend-mode: color;
+  opacity: 1;
+  pointer-events: none;
+  color: var(--tt-white);
+}
+
+/* ==========================================================================
+   Bootstrap Overrides - Remove Border Radius
+   ========================================================================== */
+
+.card,
+.card-header,
+.card-body,
+.table,
+.alert,
+.border,
+.btn,
+.form-control,
+input,
+textarea,
+button,
+.rounded,
+.rounded-0,
+.rounded-start,
+.rounded-end {
+  border-radius: var(--tt-border-radius);
+}
+
+/* ==========================================================================
+   Hero Sections - Bootstrap 5.3 Best Practices
+   ========================================================================== */
+
+/* Base hero section styles */
+.hero-section {
+  position: relative;
+  width: 100vw;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Desktop: Account for sidebar width using Bootstrap responsive utilities */
+@media (min-width: 768px) {
+  .hero-section {
+    /* Use calc() with CSS custom property for precise positioning */
+    width: calc(100vw - var(--tt-sidebar-width)) !important;
+    margin-left: var(--tt-sidebar-width);
+    /* Alternative using Bootstrap's start positioning */
+    position: relative !important;
+    left: 0;
+  }
+  
+  /* Utility class for hero sections that need full viewport positioning */
+  .hero-section-offset {
+    margin-left: var(--tt-sidebar-width) !important;
+    width: calc(100vw - var(--tt-sidebar-width)) !important;
+  }
+}
+
+/* Mobile: Full width without sidebar offset */
+@media (max-width: 767.98px) {
+  .hero-section {
+    width: 100vw;
+    margin-left: 0;
+    left: 0;
+  }
+  
+  .hero-section-offset {
+    margin-left: 0 !important;
+    width: 100vw !important;
+  }
+}
+
+
+.hero-section h2 {
+  color: var(--tt-white);
+}
+
+/* ==========================================================================
+   Responsive Design
+   ========================================================================== */
+
+@media (min-width: 768px) {
+  .sidebar-toggler {
+    display: none;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .sidebar {
+    left: calc(-1 * var(--tt-sidebar-width));
+    transition: left var(--tt-transition);
+  }
+
+  .sidebar.open {
+    left: 0;
+  }
+
+  .main-content {
+    margin-left: 0;
+    padding-top: 4rem;
+  }
+}
+
+/* ==========================================================================
+   Animations
+   ========================================================================== */
+
+.fade-in {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.slide-up {
+  animation: slideUp 0.4s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ==========================================================================
+   Print Styles
+   ========================================================================== */
+
+@media print {
+  .sidebar,
+  .dark-toggle,
+  .sidebar-toggler {
+    display: none;
+  }
+
+  .main-content {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-color: white;
+    color: black;
+  }
+}
+
+/* Tweak outline-dark for dark mode contrast */
+body.dark-mode .btn-outline-dark {
+  color: var(--tt-white) !important;
+  border-color: var(--tt-white) !important;
+}
+
+/* ==========================================================================
+   Tooltips - Bootstrap 5.3.x Compatible
+   ========================================================================== */
+
+.tooltip {
+  --bs-tooltip-bg: var(--tt-primary);
+  --bs-tooltip-color: var(--tt-white);
+  --bs-tooltip-opacity: 1;
+  --bs-tooltip-padding-x: 1rem;
+  --bs-tooltip-padding-y: 0.75rem;
+  --bs-tooltip-font-size: 0.875rem;
+  --bs-tooltip-border-radius: var(--tt-border-radius);
+  --bs-tooltip-max-width: 260px;
+  font-family: var(--tt-font-primary);
+  font-weight: 400;
+  text-align: center;
+  line-height: 1.4;
+}
+
+body.dark-mode .tooltip {
+  --bs-tooltip-bg: var(--tt-white);
+  --bs-tooltip-color: var(--tt-primary);
+}
+
+.tooltip.show {
+  opacity: 1;
+}
+
+/* ==========================================================================
+   Z-index: Ensure modal/backdrop are above custom fixed UI
+   ========================================================================== */
+.modal {
+  z-index: var(--tt-z-modal) !important;
+}
+.modal-backdrop {
+  z-index: var(--tt-z-backdrop) !important;
+}
+.toast-container {
+  z-index: var(--tt-z-toast) !important;
+}
+
+/* ==========================================================================
+   Toasts – Modern UX (clean, subtle, accessible)
+   ========================================================================== */
+/***** Containers per placement *****/
+.tt-toast-container {
+  position: fixed;
+  inset: auto auto 1rem 1rem; /* default bottom-start */
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  z-index: var(--tt-z-toast);
+  pointer-events: none;
+}
+.tt-toast-container[data-placement="bottom-end"] { right: 1rem; left: auto; bottom: 1rem; top: auto; }
+.tt-toast-container[data-placement="bottom-center"] { left: 50%; transform: translateX(-50%); bottom: 1rem; top: auto; }
+.tt-toast-container[data-placement="top-end"] { right: 1rem; left: auto; top: 1rem; bottom: auto; }
+.tt-toast-container[data-placement="top-start"] { left: 1rem; top: 1rem; bottom: auto; }
+.tt-toast-container[data-placement="top-center"] { left: 50%; transform: translateX(-50%); top: 1rem; bottom: auto; }
+
+/***** Toast card *****/
+.tt-toast.toast {
+  --tt-toast-bg: var(--tt-bg);
+  --tt-toast-fg: var(--tt-text);
+  --tt-toast-border: var(--tt-border);
+  background: var(--tt-toast-bg);
+  color: var(--tt-toast-fg);
+  border: 1px solid var(--tt-toast-border);
+  border-radius: var(--tt-border-radius);
+  box-shadow: 0 8px 24px rgba(0,0,0,.12);
+  overflow: hidden;
+  pointer-events: auto; /* allow interaction */
+}
+
+/* Variant colors */
+.tt-toast[data-type="success"] { --tt-toast-bg: var(--tt-success-bg); --tt-toast-fg: var(--tt-success-fg); --tt-toast-border: var(--tt-success-border); }
+.tt-toast[data-type="info"]    { --tt-toast-bg: var(--tt-info-bg);    --tt-toast-fg: var(--tt-info-fg);    --tt-toast-border: var(--tt-info-border); }
+.tt-toast[data-type="warning"] { --tt-toast-bg: var(--tt-warning-bg); --tt-toast-fg: var(--tt-warning-fg); --tt-toast-border: var(--tt-warning-border); }
+.tt-toast[data-type="danger"]  { --tt-toast-bg: var(--tt-danger-bg);  --tt-toast-fg: var(--tt-danger-fg);  --tt-toast-border: var(--tt-danger-border); }
+.tt-toast[data-type="neutral"] { --tt-toast-bg: var(--tt-bg);         --tt-toast-fg: var(--tt-text);       --tt-toast-border: var(--tt-border); }
+
+/* Header and body */
+.tt-toast .toast-header {
+  background: transparent;
+  color: var(--tt-toast-fg);
+  border-bottom: 1px solid color-mix(in srgb, var(--tt-toast-border) 80%, transparent);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+}
+.tt-toast .toast-body {
+  color: var(--tt-toast-fg);
+}
+.tt-toast .btn-close { filter: invert(1) grayscale(1); opacity: .9; }
+
+/* Progress bar timer */
+.tt-toast .tt-toast-progress {
+  position: absolute;
+  left: 0; bottom: 0; height: 3px; width: 100%;
+  background: color-mix(in srgb, var(--tt-toast-fg) 30%, transparent);
+  transform-origin: left;
+  transform: scaleX(1);
+  transition: transform linear;
+}
+
+/* Animations */
+.tt-toast.fade.show { animation: ttToastIn .2s ease-out; }
+@keyframes ttToastIn {
+  from { transform: translateY(6px); opacity: 0; }
+  to   { transform: translateY(0); opacity: 1; }
+}
+
+/* Dark mode tweaks */
+body.dark-mode .tt-toast[data-type="neutral"] {
+  --tt-toast-bg: var(--tt-neutral-dark-bg);
+  --tt-toast-fg: var(--tt-neutral-dark-fg);
+  --tt-toast-border: var(--tt-neutral-dark-border);
+}
+
+/* ==========================================================================
+   Modal – TRIOTRONIK Corporate Style (Bootstrap 5.3)
+   - Flat design (no radius), corporate typography
+   - Uses design tokens and supports dark mode via body.dark-mode
+   - Smooth but subtle micro-interactions, accessible focus states
+   ========================================================================== */
+
+/* Base modal variables and flat look */
+.modal {
+  /* Bootstrap CSS variables */
+  --bs-modal-bg: var(--tt-bg);
+  --bs-modal-color: var(--tt-text);
+  --bs-modal-border-color: var(--tt-border);
+  --bs-modal-border-width: 1px;
+  --bs-modal-border-radius: var(--tt-border-radius);
+  --bs-modal-header-border-color: var(--tt-border);
+  --bs-modal-footer-border-color: var(--tt-border);
+  --bs-modal-padding: 1.25rem;          /* content padding */
+  --bs-modal-header-padding: 1rem 1.25rem;
+  --bs-modal-footer-gap: 0.75rem;       /* tighter, UX-optimized spacing */
+  --bs-modal-title-line-height: 1.3;
+  --bs-modal-width: 640px;              /* slightly wider default */
+}
+
+/* Content panel: flat, subtle elevation */
+.modal-content {
+  border: 1px solid var(--tt-border);
+  border-radius: var(--tt-border-radius);
+  background-color: var(--tt-bg);
+  color: var(--tt-text);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+  transition: transform var(--tt-transition), box-shadow var(--tt-transition), background-color var(--tt-transition), color var(--tt-transition);
+}
+
+/* Header: uppercase, clear visual hierarchy */
+.modal-header {
+  align-items: center;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--tt-border);
+}
+
+.modal-title {
+  font-family: var(--tt-font-primary);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 1.125rem; /* 18px base */
+  line-height: 1.3;
+}
+
+/* Body: comfortable reading measure */
+.modal-body {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Footer: flat, space-efficient */
+.modal-footer {
+  border-top: 1px solid var(--tt-border);
+  gap: var(--bs-modal-footer-gap);
+}
+
+/* Backdrop: brand-aligned tint with subtle blur */
+.modal-backdrop {
+  --bs-backdrop-bg: var(--tt-text);
+  --bs-backdrop-opacity: 0.35;
+  backdrop-filter: blur(2px);
+}
+
+/* Micro-interactions: gentle entrance */
+.modal.fade .modal-dialog {
+  transform: translateY(12px) scale(0.98);
+  transition: transform var(--tt-transition), opacity var(--tt-transition);
+}
+.modal.show .modal-dialog {
+  transform: translateY(0) scale(1);
+}
+
+/* Close button: accessible, minimalistic */
+.modal .btn-close {
+  opacity: 0.7;
+  transition: opacity var(--tt-transition), transform var(--tt-transition), filter var(--tt-transition);
+}
+.modal .btn-close:hover {
+  opacity: 1;
+  transform: rotate(90deg);
+}
+.modal .btn-close:focus-visible {
+  outline: 2px solid var(--tt-accent);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+/* Ensure visibility in dark mode */
+body.dark-mode .modal .btn-close {
+  filter: invert(1) grayscale(100%);
+}
+
+/* Buttons inside modal: focus clarity without noisy shadows */
+.modal .btn:focus-visible {
+  outline: 2px solid var(--tt-accent);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+
+/* Form controls inside modal inherit dark/light tokens smoothly */
+.modal .form-control {
+  background-color: var(--tt-input-bg);
+  color: var(--tt-input-text);
+  border-color: var(--tt-input-border);
+}
+.modal .form-control:focus {
+  border-color: var(--tt-input-focus);
+  box-shadow: none;
+  outline: 2px solid var(--tt-input-focus);
+  outline-offset: 2px;
+}
+
+/* Size variants with consistent spacing */
+.modal-sm { --bs-modal-width: 420px; }
+.modal-lg { --bs-modal-width: 860px; }
+.modal-xl { --bs-modal-width: 1140px; }
+/* Oversized variant for showcase/complex dialogs */
+.modal-xxl { --bs-modal-width: min(90vw, 1360px); }
+
+/* Responsive width adjustments */
+@media (max-width: 575.98px) {
+  .modal { --bs-modal-padding: 1rem; --bs-modal-header-padding: 0.75rem 1rem; }
+  .modal-title { font-size: 1rem; letter-spacing: 0.05em; }
+}
+
+/* ==========================================================================
+   Fixed Ribbon – sitewide announcement/label
+   - Accounts for sidebar offset on desktop
+   - Sits below modals/backdrops in stacking context
+   ========================================================================== */
+.tt-fixed-ribbon {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  /* Keep ribbon below modal/backdrop reliably */
+  z-index: var(--tt-z-sticky);
+  background: linear-gradient(90deg, var(--tt-primary) 0%, var(--tt-accent) 100%);
+  color: var(--tt-white);
+  padding: 0.5rem 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+/* When any modal is open, don't let the ribbon intercept clicks */
+.modal-open .tt-fixed-ribbon {
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-100%);
+}
+.tt-fixed-ribbon {
+  transition: opacity var(--tt-transition-fast), transform var(--tt-transition-fast);
+}
+.tt-fixed-ribbon .ribbon-inner {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: space-between;
+}
+.tt-fixed-ribbon .ribbon-text {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08rem;
+}
+@media (min-width: 768px) {
+  .tt-fixed-ribbon {
+    left: var(--tt-sidebar-width);
+    width: calc(100vw - var(--tt-sidebar-width));
+  }
+}
+
+/* Add top spacing to content when ribbon visible on small screens */
+@media (max-width: 767.98px) {
+  body { padding-top: 3rem; }
+}
+
+/* Marketing-Pakete tables: sticky headers within scrollable container */
+.tt-table-sticky {
+  max-height: 60vh;
+  overflow: auto;
+}
+.tt-table-sticky .table {
+  margin-bottom: 0;
+}
+.tt-table-sticky thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+/* Ensure header background remains visible when sticky */
+.tt-table-sticky thead.table-light th {
+  background-color: var(--bs-table-bg, var(--tt-bg));
+}

@@ -1,0 +1,128 @@
+# Large files (>99MB)
+# Note: Git has a 100MB file size limit by default
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.mov
+*.mp4
+*.avi
+*.mkv
+*.wmv
+*.flv
+*.webm
+*.m4v
+*.3gp
+*.iso
+*.dmg
+*.exe
+*.msi
+*.deb
+*.rpm
+*.pkg
+
+# Large image files that might exceed 99MB
+*.psd
+*.ai
+*.eps
+*.indd
+*.tiff
+*.tif
+*.bmp
+*.raw
+*.cr2
+*.nef
+*.dng
+
+# Large audio files
+*.wav
+*.flac
+*.aiff
+*.m4a
+*.wma
+
+# Backup files that can get large
+*.backup
+*.bak
+*.old
+*.orig
+*.tmp
+*.temp
+
+# Database files that can grow large
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.accdb
+
+# Log files
+*.log
+logs/
+log/
+
+# Node.js dependencies (if using)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*.swo
+*~
+
+# Build directories
+dist/
+build/
+out/
+
+# Cache directories
+.cache/
+.parcel-cache/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Temporary directories
+temp/
+tmp/
+.tmp/
+
+# Archive directories
+archives/
+backups/
+
+# Large documentation files
+*.pdf
+# Uncomment the line above if PDF files are large
+# Comment it out if you need to track PDF files in git
+
+# Large font files (uncomment if needed)
+# *.woff2
+# *.woff
+# *.ttf
+# *.otf
+# *.eot
+
+# Compressed assets that might be large
+# *.min.js
+# *.min.css
+# Uncomment above if minified files are generated and large

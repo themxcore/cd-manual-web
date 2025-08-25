@@ -1,0 +1,43 @@
+# Normalize text files and handle line endings
+* text=auto
+
+# Use LF for source files
+*.html text eol=lf
+*.css  text eol=lf
+*.js   text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+
+# Windows scripts keep CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Mark common binary assets
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.webp binary
+*.ico  binary
+*.pdf  binary
+*.eps  binary
+*.ai   binary
+*.psd  binary
+*.ttf  binary
+*.otf  binary
+*.eot  binary
+*.woff binary
+*.woff2 binary
+*.zip  binary
+*.rar  binary
+*.7z   binary
+*.tar  binary
+*.gz   binary
+*.tgz  binary
+*.mp4  binary
+*.mov  binary
+*.avi  binary
+

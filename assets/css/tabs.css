@@ -1,0 +1,101 @@
+/* TRIOTRONIK Flat Tabs */
+
+/* Container */
+.nav.tt-tabs {
+  --tt-tabs-gap: 8px;
+  --tt-tabs-padding-x: 12px;
+  --tt-tabs-padding-y: 10px;
+  --tt-tabs-radius: 8px;
+  --tt-tabs-indicator: var(--tt-accent);
+  --tt-tabs-text: var(--tt-text);
+  --tt-tabs-muted: var(--tt-muted);
+  --tt-tabs-border: var(--tt-border);
+  --tt-tabs-surface: var(--tt-surface, var(--tt-bg));
+
+  display: flex;
+  gap: var(--tt-tabs-gap);
+  border-bottom: 1px solid var(--tt-tabs-border);
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none; /* Firefox */
+}
+
+.nav.tt-tabs::-webkit-scrollbar { display: none; }
+
+/* Individual tab button */
+.nav-link.tt-tab {
+  position: relative;
+  appearance: none;
+  background: none;
+  border: 0;
+  margin: 0;
+  padding: var(--tt-tabs-padding-y) var(--tt-tabs-padding-x);
+  color: var(--tt-tabs-muted);
+  font-weight: 500;
+  border-radius: 0;
+  outline: none;
+}
+
+/* Hover/active states */
+.nav-link.tt-tab:hover {
+  color: var(--tt-tabs-text);
+}
+
+.nav-link.tt-tab.active {
+  color: var(--tt-tabs-text);
+  font-weight: 600;
+}
+
+/* Underline indicator */
+.nav-link.tt-tab::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: -1px;
+  height: 2px;
+  background: var(--tt-tabs-indicator);
+  border-radius: 2px;
+  transform: scaleX(0.2);
+  opacity: 0;
+  transition: transform 160ms ease, opacity 160ms ease;
+}
+
+.nav-link.tt-tab.active::after {
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+/* Focus visible ring (accessibility) */
+.nav-link.tt-tab:focus-visible {
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--tt-tabs-indicator), transparent 70%);
+  border-radius: 6px;
+}
+
+/* Disabled state */
+.nav-link.tt-tab:disabled,
+.nav-link.tt-tab[aria-disabled="true"] {
+  color: color-mix(in srgb, var(--tt-tabs-muted), transparent 30%);
+  opacity: .7;
+  cursor: not-allowed;
+}
+
+/* Content card style */
+.tt-tab-content {
+  --tt-tabs-content-bg: var(--tt-tabs-surface);
+  --tt-tabs-content-border: var(--tt-tabs-border);
+
+  background: var(--tt-tabs-content-bg);
+  border: 1px solid var(--tt-tabs-content-border);
+  border-radius: 10px;
+}
+
+/* Density tweaks for small screens */
+@media (max-width: 576px) {
+  .nav.tt-tabs {
+    --tt-tabs-padding-x: 10px;
+    --tt-tabs-padding-y: 9px;
+  }
+}
+

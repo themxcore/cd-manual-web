@@ -1,0 +1,225 @@
+id;parent_id;name_de;name_en;slug_de;slug_en;url_de;url_en;position;active
+1;;Produkte;Products;produkte;products;/produkte;/products;1;1
+2;1;Glasfaser / FTTx;Fiber / FTTx;glasfaser-fttx;fiber-fttx;/produkte/glasfaser-fttx;/products/fiber-fttx;1;1
+3;2;LWL Kabel;Fiber Cables;lwl-kabel;fiber-cables;/produkte/glasfaser-fttx/lwl-kabel;/products/fiber-fttx/fiber-cables;1;1
+4;2;Kupplungen;Couplers;kupplungen;couplers;/produkte/glasfaser-fttx/kupplungen;/products/fiber-fttx/couplers;2;1
+5;2;LWL Patchkabel;Fiber Patch Cords;lwl-patchkabel;fiber-patch-cords;/produkte/glasfaser-fttx/lwl-patchkabel;/products/fiber-fttx/fiber-patch-cords;3;1
+6;2;Pigtails;Pigtails;pigtails;pigtails;/produkte/glasfaser-fttx/pigtails;/products/fiber-fttx/pigtails;4;1
+7;2;Spleißboxen;Splice Boxes;spleissboxen;splice-boxes;/produkte/glasfaser-fttx/spleissboxen;/products/fiber-fttx/splice-boxes;5;1
+8;2;Werkzeuge;Tools;werkzeuge;tools;/produkte/glasfaser-fttx/werkzeuge;/products/fiber-fttx/tools;6;1
+9;2;Medienkonverter;Media Converters;medienkonverter;media-converters;/produkte/glasfaser-fttx/medienkonverter;/products/fiber-fttx/media-converters;7;1
+10;2;SFPs / XFPs;SFPs / XFPs;sfps-xfps;sfps-xfps;/produkte/glasfaser-fttx/sfps-xfps;/products/fiber-fttx/sfps-xfps;8;1
+11;1;Verkabelung;Structured Cabling;verkabelung;structured-cabling;/produkte/verkabelung;/products/structured-cabling;2;1
+12;11;Patchkabel;Patch Cables;patchkabel;patch-cables;/produkte/verkabelung/patchkabel;/products/structured-cabling/patch-cables;1;1
+13;11;Patchkabel SLIM;Patch Cables SLIM;patchkabel-slim;patch-cables-slim;/produkte/verkabelung/patchkabel-slim;/products/structured-cabling/patch-cables-slim;2;1
+14;11;Installationskabel;Installation Cables;installationskabel;installation-cables;/produkte/verkabelung/installationskabel;/products/structured-cabling/installation-cables;3;1
+15;11;Keystone System;Keystone System;keystone-system;keystone-system;/produkte/verkabelung/keystone-system;/products/structured-cabling/keystone-system;4;1
+16;15;Dosen;Outlets;dosen;outlets;/produkte/verkabelung/keystone-system/dosen;/products/structured-cabling/keystone-system/outlets;1;1
+17;15;Jacks;Jacks;jacks;jacks;/produkte/verkabelung/keystone-system/jacks;/products/structured-cabling/keystone-system/jacks;2;1
+18;15;Panele;Panels;panele;panels;/produkte/verkabelung/keystone-system/panele;/products/structured-cabling/keystone-system/panels;3;1
+19;15;Zubehör;Accessories;zubehoer;accessories;/produkte/verkabelung/keystone-system/zubehoer;/products/structured-cabling/keystone-system/accessories;4;1
+20;11;Patch Panele;Patch Panels;patch-panele;patch-panels;/produkte/verkabelung/patch-panele;/products/structured-cabling/patch-panels;5;1
+21;11;Datendosen;Data Outlets;datendosen;data-outlets;/produkte/verkabelung/datendosen;/products/structured-cabling/data-outlets;6;1
+22;11;Schränke;Cabinets;schraenke;cabinets;/produkte/verkabelung/schraenke;/products/structured-cabling/cabinets;7;1
+23;22;Standschränke;Floor Cabinets;standschraenke;floor-cabinets;/produkte/verkabelung/schraenke/standschraenke;/products/structured-cabling/cabinets/floor-cabinets;1;1
+24;22;Serverschränke;Server Cabinets;serverschraenke;server-cabinets;/produkte/verkabelung/schraenke/serverschraenke;/products/structured-cabling/cabinets/server-cabinets;2;1
+25;22;Wandschränke;Wall Cabinets;wandschraenke;wall-cabinets;/produkte/verkabelung/schraenke/wandschraenke;/products/structured-cabling/cabinets/wall-cabinets;3;1
+26;22;Netzverteilerleisten;Power Distribution;netzverteilerleisten;power-distribution;/produkte/verkabelung/schraenke/netzverteilerleisten;/products/structured-cabling/cabinets/power-distribution;4;1
+27;22;Schrankzubehör;Cabinet Accessories;schrankzubehoer;cabinet-accessories;/produkte/verkabelung/schraenke/schrankzubehoer;/products/structured-cabling/cabinets/cabinet-accessories;5;1
+28;11;Zubehör;Accessories;zubehoer;accessories;/produkte/verkabelung/zubehoer;/products/structured-cabling/accessories;8;1
+29;28;Messgeräte / Tester;Testers;messgeraete-tester;testers;/produkte/verkabelung/zubehoer/messgeraete-tester;/products/structured-cabling/accessories/testers;1;1
+30;28;Werkzeuge;Tools;werkzeuge;tools;/produkte/verkabelung/zubehoer/werkzeuge;/products/structured-cabling/accessories/tools;2;1
+31;28;Steckverbinder;Connectors;steckverbinder;connectors;/produkte/verkabelung/zubehoer/steckverbinder;/products/structured-cabling/accessories/connectors;3;1
+32;28;Stromversorgung;Power Supply;stromversorgung;power-supply;/produkte/verkabelung/zubehoer/stromversorgung;/products/structured-cabling/accessories/power-supply;4;1
+33;11;USB;USB;usb;usb;/produkte/verkabelung/usb;/products/structured-cabling/usb;9;1
+34;11;Elektriker;Electrician;elektriker;electrician;/produkte/verkabelung/elektriker;/products/structured-cabling/electrician;10;1
+35;1;Wireless;Wireless;wireless;wireless;/produkte/wireless;/products/wireless;3;1
+36;35;Outdoor WLAN Systeme;Outdoor WLAN Systems;outdoor-wlan-systeme;outdoor-wlan-systems;/produkte/wireless/outdoor-wlan-systeme;/products/wireless/outdoor-wlan-systems;1;1
+37;36;CPE / P2P WLAN;CPE / P2P WLAN;cpe-p2p-wlan;cpe-p2p-wlan;/produkte/wireless/outdoor-wlan-systeme/cpe-p2p-wlan;/products/wireless/outdoor-wlan-systems/cpe-p2p-wlan;1;1
+38;36;Access Points / Hotspots;Access Points / Hotspots;access-points-hotspots;access-points-hotspots;/produkte/wireless/outdoor-wlan-systeme/access-points-hotspots;/products/wireless/outdoor-wlan-systems/access-points-hotspots;2;1
+39;36;Controller basiertes WLAN;Controller-based WLAN;controller-wlan;controller-wlan;/produkte/wireless/outdoor-wlan-systeme/controller-wlan;/products/wireless/outdoor-wlan-systems/controller-wlan;3;1
+40;36;Wireless Backhaul;Wireless Backhaul;wireless-backhaul;wireless-backhaul;/produkte/wireless/outdoor-wlan-systeme/wireless-backhaul;/products/wireless/outdoor-wlan-systems/wireless-backhaul;4;1
+41;35;Indoor WLAN Systeme;Indoor WLAN Systems;indoor-wlan-systeme;indoor-wlan-systems;/produkte/wireless/indoor-wlan-systeme;/products/wireless/indoor-wlan-systems;2;1
+42;41;Controller basiertes WLAN;Controller-based WLAN;controller-wlan;controller-wlan;/produkte/wireless/indoor-wlan-systeme/controller-wlan;/products/wireless/indoor-wlan-systems/controller-wlan;1;1
+43;41;Access Points / Hotspots;Access Points / Hotspots;access-points-hotspots;access-points-hotspots;/produkte/wireless/indoor-wlan-systeme/access-points-hotspots;/products/wireless/indoor-wlan-systems/access-points-hotspots;2;1
+44;41;Router;Router;router;router;/produkte/wireless/indoor-wlan-systeme/router;/products/wireless/indoor-wlan-systems/router;3;1
+45;35;Antennen;Antennas;antennen;antennas;/produkte/wireless/antennen;/products/wireless/antennas;3;1
+46;45;Rundstrahl / Omni;Omni Antenna;rundstrahl-omni;omni-antenna;/produkte/wireless/antennen/rundstrahl-omni;/products/wireless/antennas/omni-antenna;1;1
+47;45;Sektor Antenne;Sector Antenna;sektor-antenne;sector-antenna;/produkte/wireless/antennen/sektor-antenne;/products/wireless/antennas/sector-antenna;2;1
+48;45;Richt Antenne;Directional Antenna;richt-antenne;directional-antenna;/produkte/wireless/antennen/richt-antenne;/products/wireless/antennas/directional-antenna;3;1
+49;45;Zubehör;Accessories;zubehoer;accessories;/produkte/wireless/antennen/zubehoer;/products/wireless/antennas/accessories;4;1
+50;35;Lizenzpflichtige Richtfunksysteme;Licensed Microwave Links;lizenzpflichtige-richtfunksysteme;licensed-microwave;/produkte/wireless/lizenzpflichtige-richtfunksysteme;/products/wireless/licensed-microwave;4;1
+51;50;13GHz;13GHz;13ghz;13ghz;/produkte/wireless/lizenzpflichtige-richtfunksysteme/13ghz;/products/wireless/licensed-microwave/13ghz;1;1
+52;50;15GHz;15GHz;15ghz;15ghz;/produkte/wireless/lizenzpflichtige-richtfunksysteme/15ghz;/products/wireless/licensed-microwave/15ghz;2;1
+53;50;18GHz;18GHz;18ghz;18ghz;/produkte/wireless/lizenzpflichtige-richtfunksysteme/18ghz;/products/wireless/licensed-microwave/18ghz;3;1
+54;50;24GHz;24GHz;24ghz;24ghz;/produkte/wireless/lizenzpflichtige-richtfunksysteme/24ghz;/products/wireless/licensed-microwave/24ghz;4;1
+55;50;26GHz;26GHz;26ghz;26ghz;/produkte/wireless/lizenzpflichtige-richtfunksysteme/26ghz;/products/wireless/licensed-microwave/26ghz;5;1
+56;50;32GHz;32GHz;32ghz;32ghz;/produkte/wireless/lizenzpflichtige-richtfunksysteme/32ghz;/products/wireless/licensed-microwave/32ghz;6;1
+57;50;38GHz;38GHz;38ghz;38ghz;/produkte/wireless/lizenzpflichtige-richtfunksysteme/38ghz;/products/wireless/licensed-microwave/38ghz;7;1
+58;50;42GHz;42GHz;42ghz;42ghz;/produkte/wireless/lizenzpflichtige-richtfunksysteme/42ghz;/products/wireless/licensed-microwave/42ghz;8;1
+59;50;80GHz;80GHz;80ghz;80ghz;/produkte/wireless/lizenzpflichtige-richtfunksysteme/80ghz;/products/wireless/licensed-microwave/80ghz;9;1
+60;50;Zubehör;Accessories;zubehoer;accessories;/produkte/wireless/lizenzpflichtige-richtfunksysteme/zubehoer;/products/wireless/licensed-microwave/accessories;10;1
+61;35;Zubehör;Accessories;zubehoer;accessories;/produkte/wireless/zubehoer;/products/wireless/accessories;5;1
+62;61;Gehäuse;Enclosures;gehaeuse;enclosures;/produkte/wireless/zubehoer/gehaeuse;/products/wireless/accessories/enclosures;1;1
+63;61;Koaxial Kabel;Coaxial Cable;koaxial-kabel;coaxial-cable;/produkte/wireless/zubehoer/koaxial-kabel;/products/wireless/accessories/coaxial-cable;2;1
+64;61;Montagematerial;Mounting Material;montagematerial;mounting-material;/produkte/wireless/zubehoer/montagematerial;/products/wireless/accessories/mounting-material;3;1
+65;61;Pigtails / Assemblies;Pigtails / Assemblies;pigtails-assemblies;pigtails-assemblies;/produkte/wireless/zubehoer/pigtails-assemblies;/products/wireless/accessories/pigtails-assemblies;4;1
+66;61;Steckverbinder / Adapter;Connectors / Adapters;steckverbinder-adapter;connectors-adapters;/produkte/wireless/zubehoer/steckverbinder-adapter;/products/wireless/accessories/connectors-adapters;5;1
+67;61;Blitzschutz;Surge Protection;blitzschutz;surge-protection;/produkte/wireless/zubehoer/blitzschutz;/products/wireless/accessories/surge-protection;6;1
+68;61;Netzteile / PoE;Power Supplies / PoE;netzteile-poe;power-supplies-poe;/produkte/wireless/zubehoer/netzteile-poe;/products/wireless/accessories/power-supplies-poe;7;1
+69;1;Aktive Komponenten;Active Components;aktive-komponenten;active-components;/produkte/aktive-komponenten;/products/active-components;4;1
+70;69;Switche;Switches;switche;switches;/produkte/aktive-komponenten/switche;/products/active-components/switches;1;1
+71;70;Chassis / Datacenter;Chassis / Datacenter;chassis-datacenter;chassis-datacenter;/produkte/aktive-komponenten/switche/chassis-datacenter;/products/active-components/switches/chassis-datacenter;1;1
+72;70;Managed;Managed;managed;managed;/produkte/aktive-komponenten/switche/managed;/products/active-components/switches/managed;2;1
+73;70;Unmanaged;Unmanaged;unmanaged;unmanaged;/produkte/aktive-komponenten/switche/unmanaged;/products/active-components/switches/unmanaged;3;1
+74;70;Industrial Switches;Industrial Switches;industrial-switches;industrial-switches;/produkte/aktive-komponenten/switche/industrial-switches;/products/active-components/switches/industrial-switches;4;1
+75;70;Home / SoHo;Home / SoHo;home-soho;home-soho;/produkte/aktive-komponenten/switche/home-soho;/products/active-components/switches/home-soho;5;1
+76;69;Medienkonverter;Media Converters;medienkonverter;media-converters;/produkte/aktive-komponenten/medienkonverter;/products/active-components/media-converters;2;1
+77;76;Managed;Managed;managed;managed;/produkte/aktive-komponenten/medienkonverter/managed;/products/active-components/media-converters/managed;1;1
+78;76;Unmanaged;Unmanaged;unmanaged;unmanaged;/produkte/aktive-komponenten/medienkonverter/unmanaged;/products/active-components/media-converters/unmanaged;2;1
+79;76;Seriell auf Ethernet;Serial to Ethernet;seriell-auf-ethernet;serial-to-ethernet;/produkte/aktive-komponenten/medienkonverter/seriell-auf-ethernet;/products/active-components/media-converters/serial-to-ethernet;3;1
+80;76;Video auf Glasfaser;Video over Fiber;video-auf-glasfaser;video-over-fiber;/produkte/aktive-komponenten/medienkonverter/video-auf-glasfaser;/products/active-components/media-converters/video-over-fiber;4;1
+81;76;Chassis;Chassis;chassis;chassis;/produkte/aktive-komponenten/medienkonverter/chassis;/products/active-components/media-converters/chassis;5;1
+82;69;xPON / VDSL;xPON / VDSL;xpon-vdsl;xpon-vdsl;/produkte/aktive-komponenten/xpon-vdsl;/products/active-components/xpon-vdsl;3;1
+83;82;DSLAMs;DSLAMs;dslams;dslams;/produkte/aktive-komponenten/xpon-vdsl/dslams;/products/active-components/xpon-vdsl/dslams;1;1
+84;82;VDSL;VDSL;vdsl;vdsl;/produkte/aktive-komponenten/xpon-vdsl/vdsl;/products/active-components/xpon-vdsl/vdsl;2;1
+85;82;xPONs;xPONs;xpons;xpons;/produkte/aktive-komponenten/xpon-vdsl/xpons;/products/active-components/xpon-vdsl/xpons;3;1
+86;69;SFPs / XFPs;SFPs / XFPs;sfps-xfps;sfps-xfps;/produkte/aktive-komponenten/sfps-xfps;/products/active-components/sfps-xfps;4;1
+87;69;Industrie;Industrial;industrie;industrial;/produkte/aktive-komponenten/industrie;/products/active-components/industrial;5;1
+88;87;Switches;Switches;switches;switches;/produkte/aktive-komponenten/industrie/switches;/products/active-components/industrial/switches;1;1
+89;87;Konverter;Converters;konverter;converters;/produkte/aktive-komponenten/industrie/konverter;/products/active-components/industrial/converters;2;1
+90;87;Serial Device Server;Serial Device Servers;serial-device-server;serial-device-servers;/produkte/aktive-komponenten/industrie/serial-device-server;/products/active-components/industrial/serial-device-servers;3;1
+91;87;Wireless;Wireless;wireless;wireless;/produkte/aktive-komponenten/industrie/wireless;/products/active-components/industrial/wireless;4;1
+92;87;Router;Router;router;router;/produkte/aktive-komponenten/industrie/router;/products/active-components/industrial/router;5;1
+93;87;Mobile Router;Mobile Router;mobile-router;mobile-router;/produkte/aktive-komponenten/industrie/mobile-router;/products/active-components/industrial/mobile-router;6;1
+94;87;Netzteile DIN Rail;DIN Rail PSUs;netzteile-din-rail;din-rail-psu;/produkte/aktive-komponenten/industrie/netzteile-din-rail;/products/active-components/industrial/din-rail-psu;7;1
+95;87;Steuerungstechnik;Control Technology;steuerungstechnik;control-technology;/produkte/aktive-komponenten/industrie/steuerungstechnik;/products/active-components/industrial/control-technology;8;1
+96;87;Zubehör;Accessories;zubehoer;accessories;/produkte/aktive-komponenten/industrie/zubehoer;/products/active-components/industrial/accessories;9;1
+97;69;PoE – Power over Ethernet;PoE – Power over Ethernet;poe-power-over-ethernet;poe-power-over-ethernet;/produkte/aktive-komponenten/poe-power-over-ethernet;/products/active-components/poe-power-over-ethernet;6;1
+98;97;PoE Switche;PoE Switches;poe-switche;poe-switches;/produkte/aktive-komponenten/poe-power-over-ethernet/poe-switche;/products/active-components/poe-power-over-ethernet/poe-switches;1;1
+99;97;Long Reach PoE;Long Reach PoE;long-reach-poe;long-reach-poe;/produkte/aktive-komponenten/poe-power-over-ethernet/long-reach-poe;/products/active-components/poe-power-over-ethernet/long-reach-poe;2;1
+100;97;PoE Injector Hub / Splitter;PoE Injector Hub / Splitter;poe-injector-hub-splitter;poe-injector-hub-splitter;/produkte/aktive-komponenten/poe-power-over-ethernet/poe-injector-hub-splitter;/products/active-components/poe-power-over-ethernet/poe-injector-hub-splitter;3;1
+101;97;PoE Extender;PoE Extenders;poe-extender;poe-extenders;/produkte/aktive-komponenten/poe-power-over-ethernet/poe-extender;/products/active-components/poe-power-over-ethernet/poe-extenders;4;1
+102;97;PoE Medienkonverter;PoE Media Converters;poe-medienkonverter;poe-media-converters;/produkte/aktive-komponenten/poe-power-over-ethernet/poe-medienkonverter;/products/active-components/poe-power-over-ethernet/poe-media-converters;5;1
+103;97;60W Ultra PoE;60W Ultra PoE;60w-ultra-poe;60w-ultra-poe;/produkte/aktive-komponenten/poe-power-over-ethernet/60w-ultra-poe;/products/active-components/poe-power-over-ethernet/60w-ultra-poe;6;1
+104;69;Router;Router;router;router;/produkte/aktive-komponenten/router;/products/active-components/router;7;1
+105;104;Core Router;Core Router;core-router;core-router;/produkte/aktive-komponenten/router/core-router;/products/active-components/router/core-router;1;1
+106;69;Gegensprechanlagen / VoIP;Intercom / VoIP;gegensprechanlagen-voip;intercom-voip;/produkte/aktive-komponenten/gegensprechanlagen-voip;/products/active-components/intercom-voip;8;1
+107;106;Tür Station Indoor;Door Station Indoor;tuer-station-indoor;door-station-indoor;/produkte/aktive-komponenten/gegensprechanlagen-voip/tuer-station-indoor;/products/active-components/intercom-voip/door-station-indoor;1;1
+108;106;Tür Station Outdoor;Door Station Outdoor;tuer-station-outdoor;door-station-outdoor;/produkte/aktive-komponenten/gegensprechanlagen-voip/tuer-station-outdoor;/products/active-components/intercom-voip/door-station-outdoor;2;1
+109;106;Zubehör;Accessories;zubehoer;accessories;/produkte/aktive-komponenten/gegensprechanlagen-voip/zubehoer;/products/active-components/intercom-voip/accessories;3;1
+110;106;VoIP Telefone;VoIP Phones;voip-telefone;voip-phones;/produkte/aktive-komponenten/gegensprechanlagen-voip/voip-telefone;/products/active-components/intercom-voip/voip-phones;4;1
+111;69;Powerline;Powerline;powerline;powerline;/produkte/aktive-komponenten/powerline;/products/active-components/powerline;9;1
+112;69;Software;Software;software;software;/produkte/aktive-komponenten/software;/products/active-components/software;10;1
+113;1;Video‑Sicherheits‑Systeme;Video Security Systems;video-sicherheits-systeme;video-security-systems;/produkte/video-sicherheits-systeme;/products/video-security-systems;5;1
+114;113;IP Kameras;IP Cameras;ip-kameras;ip-cameras;/produkte/video-sicherheits-systeme/ip-kameras;/products/video-security-systems/ip-cameras;1;1
+115;114;Box Kameras;Box Cameras;box-kameras;box-cameras;/produkte/video-sicherheits-systeme/ip-kameras/box-kameras;/products/video-security-systems/ip-cameras/box-cameras;1;1
+116;114;Bullet Kameras;Bullet Cameras;bullet-kameras;bullet-cameras;/produkte/video-sicherheits-systeme/ip-kameras/bullet-kameras;/products/video-security-systems/ip-cameras/bullet-cameras;2;1
+117;114;Cube Kameras;Cube Cameras;cube-kameras;cube-cameras;/produkte/video-sicherheits-systeme/ip-kameras/cube-kameras;/products/video-security-systems/ip-cameras/cube-cameras;3;1
+118;114;Dome Kameras;Dome Cameras;dome-kameras;dome-cameras;/produkte/video-sicherheits-systeme/ip-kameras/dome-kameras;/products/video-security-systems/ip-cameras/dome-cameras;4;1
+119;114;Fisheye Kameras;Fisheye Cameras;fisheye-kameras;fisheye-cameras;/produkte/video-sicherheits-systeme/ip-kameras/fisheye-kameras;/products/video-security-systems/ip-cameras/fisheye-cameras;5;1
+120;114;PTZ Kameras;PTZ Cameras;ptz-kameras;ptz-cameras;/produkte/video-sicherheits-systeme/ip-kameras/ptz-kameras;/products/video-security-systems/ip-cameras/ptz-cameras;6;1
+121;113;Analog Kameras;Analog Cameras;analog-kameras;analog-cameras;/produkte/video-sicherheits-systeme/analog-kameras;/products/video-security-systems/analog-cameras;2;1
+122;113;Rekorder;Recorders;rekorder;recorders;/produkte/video-sicherheits-systeme/rekorder;/products/video-security-systems/recorders;3;1
+123;122;DVR – Analog Rekorder;DVR – Analog Recorders;dvr-analog-rekorder;dvr-analog-recorders;/produkte/video-sicherheits-systeme/rekorder/dvr-analog-rekorder;/products/video-security-systems/recorders/dvr-analog-recorders;1;1
+124;122;NVR – IP Digital Rekorder;NVR – IP Digital Recorders;nvr-ip-digital-rekorder;nvr-ip-digital-recorders;/produkte/video-sicherheits-systeme/rekorder/nvr-ip-digital-rekorder;/products/video-security-systems/recorders/nvr-ip-digital-recorders;2;1
+125;122;Server / Workstations;Servers / Workstations;server-workstations;servers-workstations;/produkte/video-sicherheits-systeme/rekorder/server-workstations;/products/video-security-systems/recorders/servers-workstations;3;1
+126;113;Spezial Kameras;Special Cameras;spezial-kameras;special-cameras;/produkte/video-sicherheits-systeme/spezial-kameras;/products/video-security-systems/special-cameras;4;1
+127;126;Bodycams;Bodycams;bodycams;bodycams;/produkte/video-sicherheits-systeme/spezial-kameras/bodycams;/products/video-security-systems/special-cameras/bodycams;1;1
+128;126;Körpertemperaturmessung;Body Temperature Measurement;koerpertemperaturmessung;body-temperature-measurement;/produkte/video-sicherheits-systeme/spezial-kameras/koerpertemperaturmessung;/products/video-security-systems/special-cameras/body-temperature-measurement;2;1
+129;126;Personenzählung;People Counting;personenzaehlung;people-counting;/produkte/video-sicherheits-systeme/spezial-kameras/personenzaehlung;/products/video-security-systems/special-cameras/people-counting;3;1
+130;126;Anti‑Korrosion;Anti‑Corrosion;anti-korrosion;anti-corrosion;/produkte/video-sicherheits-systeme/spezial-kameras/anti-korrosion;/products/video-security-systems/special-cameras/anti-corrosion;4;1
+131;126;Thermal Kameras;Thermal Cameras;thermal-kameras;thermal-cameras;/produkte/video-sicherheits-systeme/spezial-kameras/thermal-kameras;/products/video-security-systems/special-cameras/thermal-cameras;5;1
+132;126;Kennzeichen Erkennung;License Plate Recognition;kennzeichen-erkennung;license-plate-recognition;/produkte/video-sicherheits-systeme/spezial-kameras/kennzeichen-erkennung;/products/video-security-systems/special-cameras/license-plate-recognition;6;1
+133;126;Menschen Erkennung;Human Detection;menschen-erkennung;human-detection;/produkte/video-sicherheits-systeme/spezial-kameras/menschen-erkennung;/products/video-security-systems/special-cameras/human-detection;7;1
+134;113;Encoder / Decoder;Encoders / Decoders;encoder-decoder;encoders-decoders;/produkte/video-sicherheits-systeme/encoder-decoder;/products/video-security-systems/encoders-decoders;5;1
+135;113;Monitore / Videowalls;Monitors / Videowalls;monitore-videowalls;monitors-videowalls;/produkte/video-sicherheits-systeme/monitore-videowalls;/products/video-security-systems/monitors-videowalls;6;1
+136;113;Haussteuerungen;Home Automation;haussteuerungen;home-automation;/produkte/video-sicherheits-systeme/haussteuerungen;/products/video-security-systems/home-automation;7;1
+137;113;Software;Software;software;software;/produkte/video-sicherheits-systeme/software;/products/video-security-systems/software;8;1
+138;113;Zubehör;Accessories;zubehoer;accessories;/produkte/video-sicherheits-systeme/zubehoer;/products/video-security-systems/accessories;9;1
+139;138;Brackets;Brackets;brackets;brackets;/produkte/video-sicherheits-systeme/zubehoer/brackets;/products/video-security-systems/accessories/brackets;1;1
+140;138;Ersatzteile;Spare Parts;ersatzteile;spare-parts;/produkte/video-sicherheits-systeme/zubehoer/ersatzteile;/products/video-security-systems/accessories/spare-parts;2;1
+141;138;Gehäuse;Enclosures;gehaeuse;enclosures;/produkte/video-sicherheits-systeme/zubehoer/gehaeuse;/products/video-security-systems/accessories/enclosures;3;1
+142;138;Keyboards;Keyboards;keyboards;keyboards;/produkte/video-sicherheits-systeme/zubehoer/keyboards;/products/video-security-systems/accessories/keyboards;4;1
+143;138;Objektive;Lenses;objektive;lenses;/produkte/video-sicherheits-systeme/zubehoer/objektive;/products/video-security-systems/accessories/lenses;5;1
+144;138;PoE – Power over Ethernet;PoE – Power over Ethernet;poe-power-over-ethernet;poe-power-over-ethernet;/produkte/video-sicherheits-systeme/zubehoer/poe-power-over-ethernet;/products/video-security-systems/accessories/poe-power-over-ethernet;6;1
+145;113;Alarmsysteme;Alarm Systems;alarmsysteme;alarm-systems;/produkte/video-sicherheits-systeme/alarmsysteme;/products/video-security-systems/alarm-systems;10;1
+146;;Marken;Brands;marken;brands;/marken;/brands;2;1
+147;146;LIGHTWIN;LIGHTWIN;lightwin;lightwin;/marken/lightwin;/brands/lightwin;1;1
+148;146;WIREWIN;WIREWIN;wirewin;wirewin;/marken/wirewin;/brands/wirewin;2;1
+149;146;SLIM;SLIM;slim;slim;/marken/slim;/brands/slim;3;1
+150;146;JETTING;JETTING;jetting;jetting;/marken/jetting;/brands/jetting;4;1
+151;146;JONARD TOOLS;JONARD TOOLS;jonard-tools;jonard-tools;/marken/jonard-tools;/brands/jonard-tools;5;1
+152;146;HIKVISION;HIKVISION;hikvision;hikvision;/marken/hikvision;/brands/hikvision;6;1
+153;146;UBIQUITI;UBIQUITI;ubiquiti;ubiquiti;/marken/ubiquiti;/brands/ubiquiti;7;1
+154;146;MIKROTIK;MIKROTIK;mikrotik;mikrotik;/marken/mikrotik;/brands/mikrotik;8;1
+155;146;TELTONIKA;TELTONIKA;teltonika;teltonika;/marken/teltonika;/brands/teltonika;9;1
+156;146;TP-LINK | OMADA;TP-LINK | OMADA;tp-link-omada;tp-link-omada;/marken/tp-link-omada;/brands/tp-link-omada;10;1
+157;146;AVIGILON;AVIGILON;avigilon;avigilon;/marken/avigilon;/brands/avigilon;11;1
+158;146;MOXA;MOXA;moxa;moxa;/marken/moxa;/brands/moxa;12;1
+159;146;REYEE;REYEE;reyee;reyee;/marken/reyee;/brands/reyee;13;1
+160;146;EXTREME;EXTREME;extreme;extreme;/marken/extreme;/brands/extreme;14;1
+161;146;PLANET;PLANET;planet;planet;/marken/planet;/brands/planet;15;1
+162;146;PATCHBOX;PATCHBOX;patchbox;patchbox;/marken/patchbox;/brands/patchbox;16;1
+163;146;BD ELEMENTS;BD ELEMENTS;bd-elements;bd-elements;/marken/bd-elements;/brands/bd-elements;17;1
+164;146;S+M;S+M;s-plus-m;s-plus-m;/marken/s-plus-m;/brands/s-plus-m;18;1
+165;146;AIRWIN;AIRWIN;airwin;airwin;/marken/airwin;/brands/airwin;19;1
+166;146;FELCO;FELCO;felco;felco;/marken/felco;/brands/felco;20;1
+167;;Lösungen / Projekte;Solutions / Projects;loesungen-projekte;solutions-projects;/loesungen-projekte;/solutions-projects;3;1
+168;167;Nach Branche;By Industry;nach-branche;by-industry;/loesungen-projekte/nach-branche;/solutions-projects/by-industry;1;1
+169;168;Öffentliche Hand / Smart City;Public Sector / Smart City;oeffentliche-hand-smart-city;public-sector-smart-city;/loesungen-projekte/nach-branche/oeffentliche-hand-smart-city;/solutions-projects/by-industry/public-sector-smart-city;1;1
+170;168;Energie & Utilities;Energy & Utilities;energie-utilities;energy-utilities;/loesungen-projekte/nach-branche/energie-utilities;/solutions-projects/by-industry/energy-utilities;2;1
+171;168;Verkehr & Transport;Transport & Mobility;verkehr-transport;transport-mobility;/loesungen-projekte/nach-branche/verkehr-transport;/solutions-projects/by-industry/transport-mobility;3;1
+172;168;Industrie & Produktion;Industry & Manufacturing;industrie-produktion;industry-manufacturing;/loesungen-projekte/nach-branche/industrie-produktion;/solutions-projects/by-industry/industry-manufacturing;4;1
+173;168;Bildung & Campus;Education & Campus;bildung-campus;education-campus;/loesungen-projekte/nach-branche/bildung-campus;/solutions-projects/by-industry/education-campus;5;1
+174;168;Retail & Handel;Retail;retail-handel;retail;/loesungen-projekte/nach-branche/retail-handel;/solutions-projects/by-industry/retail;6;1
+175;168;Hospitality;Hospitality;hospitality;hospitality;/loesungen-projekte/nach-branche/hospitality;/solutions-projects/by-industry/hospitality;7;1
+176;167;Nach Use Case;By Use Case;nach-use-case;by-use-case;/loesungen-projekte/nach-use-case;/solutions-projects/by-use-case;2;1
+177;176;Videoüberwachung (IP/CCTV);Video Surveillance (IP/CCTV);videoueberwachung-ip-cctv;video-surveillance-ip-cctv;/loesungen-projekte/nach-use-case/videoueberwachung-ip-cctv;/solutions-projects/by-use-case/video-surveillance-ip-cctv;1;1
+178;176;Kennzeichenerkennung (ANPR/LPR);License Plate Recognition (ANPR/LPR);kennzeichenerkennung-anpr-lpr;license-plate-recognition-anpr-lpr;/loesungen-projekte/nach-use-case/kennzeichenerkennung-anpr-lpr;/solutions-projects/by-use-case/license-plate-recognition-anpr-lpr;2;1
+179;176;People Counting / Analytics;People Counting / Analytics;people-counting-analytics;people-counting-analytics;/loesungen-projekte/nach-use-case/people-counting-analytics;/solutions-projects/by-use-case/people-counting-analytics;3;1
+180;176;Thermal Screening;Thermal Screening;thermal-screening;thermal-screening;/loesungen-projekte/nach-use-case/thermal-screening;/solutions-projects/by-use-case/thermal-screening;4;1
+181;176;WLAN‑Campus (Indoor/Outdoor);WLAN Campus (Indoor/Outdoor);wlan-campus;wlan-campus;/loesungen-projekte/nach-use-case/wlan-campus;/solutions-projects/by-use-case/wlan-campus;5;1
+182;176;Wireless Backhaul / Richtfunk;Wireless Backhaul / Microwave;wireless-backhaul-richtfunk;wireless-backhaul-microwave;/loesungen-projekte/nach-use-case/wireless-backhaul-richtfunk;/solutions-projects/by-use-case/wireless-backhaul-microwave;6;1
+183;176;FTTx Rollout;FTTx Rollout;fttx-rollout;fttx-rollout;/loesungen-projekte/nach-use-case/fttx-rollout;/solutions-projects/by-use-case/fttx-rollout;7;1
+184;176;Strukturierte Gebäudeverkabelung;Structured Building Cabling;strukturierte-gebaeudeverkabelung;structured-building-cabling;/loesungen-projekte/nach-use-case/strukturierte-gebaeudeverkabelung;/solutions-projects/by-use-case/structured-building-cabling;8;1
+185;176;Datacenter‑Switching;Datacenter Switching;datacenter-switching;datacenter-switching;/loesungen-projekte/nach-use-case/datacenter-switching;/solutions-projects/by-use-case/datacenter-switching;9;1
+186;176;Industrial Ethernet & IIoT;Industrial Ethernet & IIoT;industrial-ethernet-iiot;industrial-ethernet-iiot;/loesungen-projekte/nach-use-case/industrial-ethernet-iiot;/solutions-projects/by-use-case/industrial-ethernet-iiot;10;1
+187;176;Remote / Mobile Router (LTE/5G);Remote / Mobile Router (LTE/5G);remote-mobile-router;remote-mobile-router;/loesungen-projekte/nach-use-case/remote-mobile-router;/solutions-projects/by-use-case/remote-mobile-router;11;1
+188;176;Intercom & VoIP‑Türstation;Intercom & VoIP Door Station;intercom-voip-tuerstation;intercom-voip-door-station;/loesungen-projekte/nach-use-case/intercom-voip-tuerstation;/solutions-projects/by-use-case/intercom-voip-door-station;12;1
+189;176;PoE‑Infrastruktur (Long‑Reach/Ultra‑PoE);PoE Infrastructure (Long‑Reach/Ultra‑PoE);poe-infrastruktur;poe-infrastructure;/loesungen-projekte/nach-use-case/poe-infrastruktur;/solutions-projects/by-use-case/poe-infrastructure;13;1
+190;176;Edge‑Workstations für VMS/NVR;Edge Workstations for VMS/NVR;edge-workstations-vms-nvr;edge-workstations-vms-nvr;/loesungen-projekte/nach-use-case/edge-workstations-vms-nvr;/solutions-projects/by-use-case/edge-workstations-vms-nvr;14;1
+191;167;Services;Services;services;services;/loesungen-projekte/services;/solutions-projects/services;3;1
+192;191;Consulting;Consulting;consulting;consulting;/loesungen-projekte/services/consulting;/solutions-projects/services/consulting;1;1
+193;191;Planung & BOM;Planning & BOM;planung-bom;planning-bom;/loesungen-projekte/services/planung-bom;/solutions-projects/services/planning-bom;2;1
+194;191;Installation & Inbetriebnahme;Installation & Commissioning;installation-inbetriebnahme;installation-commissioning;/loesungen-projekte/services/installation-inbetriebnahme;/solutions-projects/services/installation-commissioning;3;1
+195;191;Wartung;Maintenance;wartung;maintenance;/loesungen-projekte/services/wartung;/solutions-projects/services/maintenance;4;1
+196;;Business;Business;business;business;/business;/business;4;1
+197;196;Schnellbestellung (Quick Order);Quick Order;schnellbestellung;quick-order;/business/schnellbestellung;/business/quick-order;1;1
+198;196;Angebotsanfrage (RFQ);Request a Quote (RFQ);angebotsanfrage;rfq;/business/angebotsanfrage;/business/rfq;2;1
+199;196;Staffelpreise / Volume Pricing;Volume Pricing;staffelpreise-volume-pricing;volume-pricing;/business/staffelpreise-volume-pricing;/business/volume-pricing;3;1
+200;196;Nachbestellen (Order History);Reorder;nachbestellen;reorder;/business/nachbestellen;/business/reorder;4;1
+201;196;Merklisten / Saved Lists;Saved Lists;merklisten;saved-lists;/business/merklisten;/business/saved-lists;5;1
+202;196;Kunden‑Login;Customer Login;kunden-login;customer-login;/business/kunden-login;/business/customer-login;6;1
+203;196;Integrationen (EDI/API);Integrations (EDI/API);integrationen-edi-api;integrations-edi-api;/business/integrationen-edi-api;/business/integrations-edi-api;7;1
+204;;Support;Support;support;support;/support;/support;5;1
+205;204;Help Center / FAQ;Help Center / FAQ;help-center-faq;help-center-faq;/support/help-center-faq;/support/help-center-faq;1;1
+206;204;Downloads;Downloads;downloads;downloads;/support/downloads;/support/downloads;2;1
+207;204;RMA / Retouren;RMA / Returns;rma-retouren;rma-returns;/support/rma-retouren;/support/rma-returns;3;1
+208;204;Garantie & Reparatur;Warranty & Repair;garantie-reparatur;warranty-repair;/support/garantie-reparatur;/support/warranty-repair;4;1
+209;204;Versand & Zahlung;Shipping & Payment;versand-zahlung;shipping-payment;/support/versand-zahlung;/support/shipping-payment;5;1
+210;204;Kontakt;Contact;kontakt;contact;/support/kontakt;/support/contact;6;1
+211;204;Auftragsstatus;Order Tracking;auftragsstatus;order-tracking;/support/auftragsstatus;/support/order-tracking;7;1
+212;;Unternehmen;Company;unternehmen;company;/unternehmen;/company;6;1
+213;212;Über uns;About Us;ueber-uns;about-us;/unternehmen/ueber-uns;/company/about-us;1;1
+214;212;Karriere;Careers;karriere;careers;/unternehmen/karriere;/company/careers;2;1
+215;212;Nachhaltigkeit;Sustainability;nachhaltigkeit;sustainability;/unternehmen/nachhaltigkeit;/company/sustainability;3;1
+216;212;Presse;Press;presse;press;/unternehmen/presse;/company/press;4;1
+217;212;News / Blog;News / Blog;news-blog;news-blog;/unternehmen/news-blog;/company/news-blog;5;1
+218;212;Partner;Partners;partner;partners;/unternehmen/partner;/company/partners;6;1
+219;;Ressourcen;Resources;ressourcen;resources;/ressourcen;/resources;7;1
+220;219;Knowledge Base;Knowledge Base;knowledge-base;knowledge-base;/ressourcen/knowledge-base;/resources/knowledge-base;1;1
+221;219;Tutorials / Guides;Tutorials / Guides;tutorials-guides;tutorials-guides;/ressourcen/tutorials-guides;/resources/tutorials-guides;2;1
+222;219;Webinare / Events;Webinars / Events;webinare-events;webinars-events;/ressourcen/webinare-events;/resources/webinars-events;3;1
+223;219;Case Studies / Referenzen;Case Studies / References;case-studies-referenzen;case-studies-references;/ressourcen/case-studies-referenzen;/resources/case-studies-references;4;1
+

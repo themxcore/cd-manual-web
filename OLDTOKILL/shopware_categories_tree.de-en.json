@@ -1,0 +1,491 @@
+{
+  "name_de": "Root",
+  "name_en": "Root",
+  "slug_de": "",
+  "slug_en": "",
+  "children": [
+    {
+      "name_de": "Produkte",
+      "name_en": "Products",
+      "slug_de": "produkte",
+      "slug_en": "products",
+      "children": [
+        {
+          "name_de": "Glasfaser / FTTx",
+          "name_en": "Fiber / FTTx",
+          "slug_de": "glasfaser-fttx",
+          "slug_en": "fiber-fttx",
+          "children": [
+            { "name_de": "LWL Kabel", "name_en": "Fiber Cables", "slug_de": "lwl-kabel", "slug_en": "fiber-cables" },
+            { "name_de": "Kupplungen", "name_en": "Couplers", "slug_de": "kupplungen", "slug_en": "couplers" },
+            { "name_de": "LWL Patchkabel", "name_en": "Fiber Patch Cords", "slug_de": "lwl-patchkabel", "slug_en": "fiber-patch-cords" },
+            { "name_de": "Pigtails", "name_en": "Pigtails", "slug_de": "pigtails", "slug_en": "pigtails" },
+            { "name_de": "Spleißboxen", "name_en": "Splice Boxes", "slug_de": "spleissboxen", "slug_en": "splice-boxes" },
+            { "name_de": "Werkzeuge", "name_en": "Tools", "slug_de": "werkzeuge", "slug_en": "tools" },
+            { "name_de": "Medienkonverter", "name_en": "Media Converters", "slug_de": "medienkonverter", "slug_en": "media-converters" },
+            { "name_de": "SFPs / XFPs", "name_en": "SFPs / XFPs", "slug_de": "sfps-xfps", "slug_en": "sfps-xfps" }
+          ]
+        },
+        {
+          "name_de": "Verkabelung",
+          "name_en": "Structured Cabling",
+          "slug_de": "verkabelung",
+          "slug_en": "structured-cabling",
+          "children": [
+            { "name_de": "Patchkabel", "name_en": "Patch Cables", "slug_de": "patchkabel", "slug_en": "patch-cables" },
+            { "name_de": "Patchkabel SLIM", "name_en": "Patch Cables SLIM", "slug_de": "patchkabel-slim", "slug_en": "patch-cables-slim" },
+            { "name_de": "Installationskabel", "name_en": "Installation Cables", "slug_de": "installationskabel", "slug_en": "installation-cables" },
+            {
+              "name_de": "Keystone System",
+              "name_en": "Keystone System",
+              "slug_de": "keystone-system",
+              "slug_en": "keystone-system",
+              "children": [
+                { "name_de": "Dosen", "name_en": "Outlets", "slug_de": "dosen", "slug_en": "outlets" },
+                { "name_de": "Jacks", "name_en": "Jacks", "slug_de": "jacks", "slug_en": "jacks" },
+                { "name_de": "Panele", "name_en": "Panels", "slug_de": "panele", "slug_en": "panels" },
+                { "name_de": "Zubehör", "name_en": "Accessories", "slug_de": "zubehoer", "slug_en": "accessories" }
+              ]
+            },
+            { "name_de": "Patch Panele", "name_en": "Patch Panels", "slug_de": "patch-panele", "slug_en": "patch-panels" },
+            { "name_de": "Datendosen", "name_en": "Data Outlets", "slug_de": "datendosen", "slug_en": "data-outlets" },
+            {
+              "name_de": "Schränke",
+              "name_en": "Cabinets",
+              "slug_de": "schraenke",
+              "slug_en": "cabinets",
+              "children": [
+                { "name_de": "Standschränke", "name_en": "Floor Cabinets", "slug_de": "standschraenke", "slug_en": "floor-cabinets" },
+                { "name_de": "Serverschränke", "name_en": "Server Cabinets", "slug_de": "serverschraenke", "slug_en": "server-cabinets" },
+                { "name_de": "Wandschränke", "name_en": "Wall Cabinets", "slug_de": "wandschraenke", "slug_en": "wall-cabinets" },
+                { "name_de": "Netzverteilerleisten", "name_en": "Power Distribution", "slug_de": "netzverteilerleisten", "slug_en": "power-distribution" },
+                { "name_de": "Schrankzubehör", "name_en": "Cabinet Accessories", "slug_de": "schrankzubehoer", "slug_en": "cabinet-accessories" }
+              ]
+            },
+            {
+              "name_de": "Zubehör",
+              "name_en": "Accessories",
+              "slug_de": "zubehoer",
+              "slug_en": "accessories",
+              "children": [
+                { "name_de": "Messgeräte / Tester", "name_en": "Testers", "slug_de": "messgeraete-tester", "slug_en": "testers" },
+                { "name_de": "Werkzeuge", "name_en": "Tools", "slug_de": "werkzeuge", "slug_en": "tools" },
+                { "name_de": "Steckverbinder", "name_en": "Connectors", "slug_de": "steckverbinder", "slug_en": "connectors" },
+                { "name_de": "Stromversorgung", "name_en": "Power Supply", "slug_de": "stromversorgung", "slug_en": "power-supply" }
+              ]
+            },
+            { "name_de": "USB", "name_en": "USB", "slug_de": "usb", "slug_en": "usb" },
+            { "name_de": "Elektriker", "name_en": "Electrician", "slug_de": "elektriker", "slug_en": "electrician" }
+          ]
+        },
+        {
+          "name_de": "Wireless",
+          "name_en": "Wireless",
+          "slug_de": "wireless",
+          "slug_en": "wireless",
+          "children": [
+            {
+              "name_de": "Outdoor WLAN Systeme",
+              "name_en": "Outdoor WLAN Systems",
+              "slug_de": "outdoor-wlan-systeme",
+              "slug_en": "outdoor-wlan-systems",
+              "children": [
+                { "name_de": "CPE / P2P WLAN", "name_en": "CPE / P2P WLAN", "slug_de": "cpe-p2p-wlan", "slug_en": "cpe-p2p-wlan" },
+                { "name_de": "Access Points / Hotspots", "name_en": "Access Points / Hotspots", "slug_de": "access-points-hotspots", "slug_en": "access-points-hotspots" },
+                { "name_de": "Controller basiertes WLAN", "name_en": "Controller-based WLAN", "slug_de": "controller-wlan", "slug_en": "controller-wlan" },
+                { "name_de": "Wireless Backhaul", "name_en": "Wireless Backhaul", "slug_de": "wireless-backhaul", "slug_en": "wireless-backhaul" }
+              ]
+            },
+            {
+              "name_de": "Indoor WLAN Systeme",
+              "name_en": "Indoor WLAN Systems",
+              "slug_de": "indoor-wlan-systeme",
+              "slug_en": "indoor-wlan-systems",
+              "children": [
+                { "name_de": "Controller basiertes WLAN", "name_en": "Controller-based WLAN", "slug_de": "controller-wlan", "slug_en": "controller-wlan" },
+                { "name_de": "Access Points / Hotspots", "name_en": "Access Points / Hotspots", "slug_de": "access-points-hotspots", "slug_en": "access-points-hotspots" },
+                { "name_de": "Router", "name_en": "Router", "slug_de": "router", "slug_en": "router" }
+              ]
+            },
+            {
+              "name_de": "Antennen",
+              "name_en": "Antennas",
+              "slug_de": "antennen",
+              "slug_en": "antennas",
+              "children": [
+                { "name_de": "Rundstrahl / Omni", "name_en": "Omni Antenna", "slug_de": "rundstrahl-omni", "slug_en": "omni-antenna" },
+                { "name_de": "Sektor Antenne", "name_en": "Sector Antenna", "slug_de": "sektor-antenne", "slug_en": "sector-antenna" },
+                { "name_de": "Richt Antenne", "name_en": "Directional Antenna", "slug_de": "richt-antenne", "slug_en": "directional-antenna" },
+                { "name_de": "Zubehör", "name_en": "Accessories", "slug_de": "zubehoer", "slug_en": "accessories" }
+              ]
+            },
+            {
+              "name_de": "Lizenzpflichtige Richtfunksysteme",
+              "name_en": "Licensed Microwave Links",
+              "slug_de": "lizenzpflichtige-richtfunksysteme",
+              "slug_en": "licensed-microwave",
+              "children": [
+                { "name_de": "13GHz", "name_en": "13GHz", "slug_de": "13ghz", "slug_en": "13ghz" },
+                { "name_de": "15GHz", "name_en": "15GHz", "slug_de": "15ghz", "slug_en": "15ghz" },
+                { "name_de": "18GHz", "name_en": "18GHz", "slug_de": "18ghz", "slug_en": "18ghz" },
+                { "name_de": "24GHz", "name_en": "24GHz", "slug_de": "24ghz", "slug_en": "24ghz" },
+                { "name_de": "26GHz", "name_en": "26GHz", "slug_de": "26ghz", "slug_en": "26ghz" },
+                { "name_de": "32GHz", "name_en": "32GHz", "slug_de": "32ghz", "slug_en": "32ghz" },
+                { "name_de": "38GHz", "name_en": "38GHz", "slug_de": "38ghz", "slug_en": "38ghz" },
+                { "name_de": "42GHz", "name_en": "42GHz", "slug_de": "42ghz", "slug_en": "42ghz" },
+                { "name_de": "80GHz", "name_en": "80GHz", "slug_de": "80ghz", "slug_en": "80ghz" },
+                { "name_de": "Zubehör", "name_en": "Accessories", "slug_de": "zubehoer", "slug_en": "accessories" }
+              ]
+            },
+            {
+              "name_de": "Zubehör",
+              "name_en": "Accessories",
+              "slug_de": "zubehoer",
+              "slug_en": "accessories",
+              "children": [
+                { "name_de": "Gehäuse", "name_en": "Enclosures", "slug_de": "gehaeuse", "slug_en": "enclosures" },
+                { "name_de": "Koaxial Kabel", "name_en": "Coaxial Cable", "slug_de": "koaxial-kabel", "slug_en": "coaxial-cable" },
+                { "name_de": "Montagematerial", "name_en": "Mounting Material", "slug_de": "montagematerial", "slug_en": "mounting-material" },
+                { "name_de": "Pigtails / Assemblies", "name_en": "Pigtails / Assemblies", "slug_de": "pigtails-assemblies", "slug_en": "pigtails-assemblies" },
+                { "name_de": "Steckverbinder / Adapter", "name_en": "Connectors / Adapters", "slug_de": "steckverbinder-adapter", "slug_en": "connectors-adapters" },
+                { "name_de": "Blitzschutz", "name_en": "Surge Protection", "slug_de": "blitzschutz", "slug_en": "surge-protection" },
+                { "name_de": "Netzteile / PoE", "name_en": "Power Supplies / PoE", "slug_de": "netzteile-poe", "slug_en": "power-supplies-poe" }
+              ]
+            }
+          ]
+        },
+        {
+          "name_de": "Aktive Komponenten",
+          "name_en": "Active Components",
+          "slug_de": "aktive-komponenten",
+          "slug_en": "active-components",
+          "children": [
+            {
+              "name_de": "Switche",
+              "name_en": "Switches",
+              "slug_de": "switche",
+              "slug_en": "switches",
+              "children": [
+                { "name_de": "Chassis / Datacenter", "name_en": "Chassis / Datacenter", "slug_de": "chassis-datacenter", "slug_en": "chassis-datacenter" },
+                { "name_de": "Managed", "name_en": "Managed", "slug_de": "managed", "slug_en": "managed" },
+                { "name_de": "Unmanaged", "name_en": "Unmanaged", "slug_de": "unmanaged", "slug_en": "unmanaged" },
+                { "name_de": "Industrial Switches", "name_en": "Industrial Switches", "slug_de": "industrial-switches", "slug_en": "industrial-switches" },
+                { "name_de": "Home / SoHo", "name_en": "Home / SoHo", "slug_de": "home-soho", "slug_en": "home-soho" }
+              ]
+            },
+            {
+              "name_de": "Medienkonverter",
+              "name_en": "Media Converters",
+              "slug_de": "medienkonverter",
+              "slug_en": "media-converters",
+              "children": [
+                { "name_de": "Managed", "name_en": "Managed", "slug_de": "managed", "slug_en": "managed" },
+                { "name_de": "Unmanaged", "name_en": "Unmanaged", "slug_de": "unmanaged", "slug_en": "unmanaged" },
+                { "name_de": "Seriell auf Ethernet", "name_en": "Serial to Ethernet", "slug_de": "seriell-auf-ethernet", "slug_en": "serial-to-ethernet" },
+                { "name_de": "Video auf Glasfaser", "name_en": "Video over Fiber", "slug_de": "video-auf-glasfaser", "slug_en": "video-over-fiber" },
+                { "name_de": "Chassis", "name_en": "Chassis", "slug_de": "chassis", "slug_en": "chassis" }
+              ]
+            },
+            {
+              "name_de": "xPON / VDSL",
+              "name_en": "xPON / VDSL",
+              "slug_de": "xpon-vdsl",
+              "slug_en": "xpon-vdsl",
+              "children": [
+                { "name_de": "DSLAMs", "name_en": "DSLAMs", "slug_de": "dslams", "slug_en": "dslams" },
+                { "name_de": "VDSL", "name_en": "VDSL", "slug_de": "vdsl", "slug_en": "vdsl" },
+                { "name_de": "xPONs", "name_en": "xPONs", "slug_de": "xpons", "slug_en": "xpons" }
+              ]
+            },
+            {
+              "name_de": "SFPs / XFPs",
+              "name_en": "SFPs / XFPs",
+              "slug_de": "sfps-xfps",
+              "slug_en": "sfps-xfps",
+              "children": [
+                { "name_de": "800G QSFP112", "name_en": "800G QSFP112", "slug_de": "800g-qsfp112", "slug_en": "800g-qsfp112" },
+                { "name_de": "400G QSFP112", "name_en": "400G QSFP112", "slug_de": "400g-qsfp112", "slug_en": "400g-qsfp112" },
+                { "name_de": "200G QSFP56", "name_en": "200G QSFP56", "slug_de": "200g-qsfp56", "slug_en": "200g-qsfp56" },
+                { "name_de": "100G QSFP28", "name_en": "100G QSFP28", "slug_de": "100g-qsfp28", "slug_en": "100g-qsfp28" },
+                { "name_de": "40G QSFP+", "name_en": "40G QSFP+", "slug_de": "40g-qsfp-plus", "slug_en": "40g-qsfp-plus" },
+                { "name_de": "25G SFP28", "name_en": "25G SFP28", "slug_de": "25g-sfp28", "slug_en": "25g-sfp28" },
+                { "name_de": "10G SFP+", "name_en": "10G SFP+", "slug_de": "10g-sfp-plus", "slug_en": "10g-sfp-plus" },
+                { "name_de": "10G WDM SFP+", "name_en": "10G WDM SFP+", "slug_de": "10g-wdm-sfp-plus", "slug_en": "10g-wdm-sfp-plus" },
+                { "name_de": "1G SFP", "name_en": "1G SFP", "slug_de": "1g-sfp", "slug_en": "1g-sfp" },
+                { "name_de": "1G WDM SFP", "name_en": "1G WDM SFP", "slug_de": "1g-wdm-sfp", "slug_en": "1g-wdm-sfp" },
+                { "name_de": "100M SFP", "name_en": "100M SFP", "slug_de": "100m-sfp", "slug_en": "100m-sfp" },
+                { "name_de": "100M WDM SFP", "name_en": "100M WDM SFP", "slug_de": "100m-wdm-sfp", "slug_en": "100m-wdm-sfp" }
+              ]
+            },
+            {
+              "name_de": "Industrie",
+              "name_en": "Industrial",
+              "slug_de": "industrie",
+              "slug_en": "industrial",
+              "children": [
+                { "name_de": "Switches", "name_en": "Switches", "slug_de": "switches", "slug_en": "switches" },
+                { "name_de": "Konverter", "name_en": "Converters", "slug_de": "konverter", "slug_en": "converters" },
+                { "name_de": "Serial Device Server", "name_en": "Serial Device Servers", "slug_de": "serial-device-server", "slug_en": "serial-device-servers" },
+                { "name_de": "Wireless", "name_en": "Wireless", "slug_de": "wireless", "slug_en": "wireless" },
+                { "name_de": "Router", "name_en": "Router", "slug_de": "router", "slug_en": "router" },
+                { "name_de": "Mobile Router", "name_en": "Mobile Router", "slug_de": "mobile-router", "slug_en": "mobile-router" },
+                { "name_de": "Netzteile DIN Rail", "name_en": "DIN Rail PSUs", "slug_de": "netzteile-din-rail", "slug_en": "din-rail-psu" },
+                { "name_de": "Steuerungstechnik", "name_en": "Control Technology", "slug_de": "steuerungstechnik", "slug_en": "control-technology" },
+                { "name_de": "Zubehör", "name_en": "Accessories", "slug_de": "zubehoer", "slug_en": "accessories" }
+              ]
+            },
+            {
+              "name_de": "PoE – Power over Ethernet",
+              "name_en": "PoE – Power over Ethernet",
+              "slug_de": "poe-power-over-ethernet",
+              "slug_en": "poe-power-over-ethernet",
+              "children": [
+                { "name_de": "PoE Switche", "name_en": "PoE Switches", "slug_de": "poe-switche", "slug_en": "poe-switches" },
+                { "name_de": "Long Reach PoE", "name_en": "Long Reach PoE", "slug_de": "long-reach-poe", "slug_en": "long-reach-poe" },
+                { "name_de": "PoE Injector Hub / Splitter", "name_en": "PoE Injector Hub / Splitter", "slug_de": "poe-injector-hub-splitter", "slug_en": "poe-injector-hub-splitter" },
+                { "name_de": "PoE Extender", "name_en": "PoE Extenders", "slug_de": "poe-extender", "slug_en": "poe-extenders" },
+                { "name_de": "PoE Medienkonverter", "name_en": "PoE Media Converters", "slug_de": "poe-medienkonverter", "slug_en": "poe-media-converters" },
+                { "name_de": "60W Ultra PoE", "name_en": "60W Ultra PoE", "slug_de": "60w-ultra-poe", "slug_en": "60w-ultra-poe" }
+              ]
+            },
+            {
+              "name_de": "Router",
+              "name_en": "Router",
+              "slug_de": "router",
+              "slug_en": "router",
+              "children": [ { "name_de": "Core Router", "name_en": "Core Router", "slug_de": "core-router", "slug_en": "core-router" } ]
+            },
+            {
+              "name_de": "Gegensprechanlagen / VoIP",
+              "name_en": "Intercom / VoIP",
+              "slug_de": "gegensprechanlagen-voip",
+              "slug_en": "intercom-voip",
+              "children": [
+                { "name_de": "Tür Station Indoor", "name_en": "Door Station Indoor", "slug_de": "tuer-station-indoor", "slug_en": "door-station-indoor" },
+                { "name_de": "Tür Station Outdoor", "name_en": "Door Station Outdoor", "slug_de": "tuer-station-outdoor", "slug_en": "door-station-outdoor" },
+                { "name_de": "Zubehör", "name_en": "Accessories", "slug_de": "zubehoer", "slug_en": "accessories" },
+                { "name_de": "VoIP Telefone", "name_en": "VoIP Phones", "slug_de": "voip-telefone", "slug_en": "voip-phones" }
+              ]
+            },
+            { "name_de": "Powerline", "name_en": "Powerline", "slug_de": "powerline", "slug_en": "powerline" },
+            { "name_de": "Software", "name_en": "Software", "slug_de": "software", "slug_en": "software" }
+          ]
+        },
+        {
+          "name_de": "Video‑Sicherheits‑Systeme",
+          "name_en": "Video Security Systems",
+          "slug_de": "video-sicherheits-systeme",
+          "slug_en": "video-security-systems",
+          "children": [
+            {
+              "name_de": "IP Kameras",
+              "name_en": "IP Cameras",
+              "slug_de": "ip-kameras",
+              "slug_en": "ip-cameras",
+              "children": [
+                { "name_de": "Box Kameras", "name_en": "Box Cameras", "slug_de": "box-kameras", "slug_en": "box-cameras" },
+                { "name_de": "Bullet Kameras", "name_en": "Bullet Cameras", "slug_de": "bullet-kameras", "slug_en": "bullet-cameras" },
+                { "name_de": "Cube Kameras", "name_en": "Cube Cameras", "slug_de": "cube-kameras", "slug_en": "cube-cameras" },
+                { "name_de": "Dome Kameras", "name_en": "Dome Cameras", "slug_de": "dome-kameras", "slug_en": "dome-cameras" },
+                { "name_de": "Fisheye Kameras", "name_en": "Fisheye Cameras", "slug_de": "fisheye-kameras", "slug_en": "fisheye-cameras" },
+                { "name_de": "PTZ Kameras", "name_en": "PTZ Cameras", "slug_de": "ptz-kameras", "slug_en": "ptz-cameras" }
+              ]
+            },
+            { "name_de": "Analog Kameras", "name_en": "Analog Cameras", "slug_de": "analog-kameras", "slug_en": "analog-cameras" },
+            {
+              "name_de": "Rekorder",
+              "name_en": "Recorders",
+              "slug_de": "rekorder",
+              "slug_en": "recorders",
+              "children": [
+                { "name_de": "DVR – Analog Rekorder", "name_en": "DVR – Analog Recorders", "slug_de": "dvr-analog-rekorder", "slug_en": "dvr-analog-recorders" },
+                { "name_de": "NVR – IP Digital Rekorder", "name_en": "NVR – IP Digital Recorders", "slug_de": "nvr-ip-digital-rekorder", "slug_en": "nvr-ip-digital-recorders" },
+                { "name_de": "Server / Workstations", "name_en": "Servers / Workstations", "slug_de": "server-workstations", "slug_en": "servers-workstations" }
+              ]
+            },
+            {
+              "name_de": "Spezial Kameras",
+              "name_en": "Special Cameras",
+              "slug_de": "spezial-kameras",
+              "slug_en": "special-cameras",
+              "children": [
+                { "name_de": "Bodycams", "name_en": "Bodycams", "slug_de": "bodycams", "slug_en": "bodycams" },
+                { "name_de": "Körpertemperaturmessung", "name_en": "Body Temperature Measurement", "slug_de": "koerpertemperaturmessung", "slug_en": "body-temperature-measurement" },
+                { "name_de": "Personenzählung", "name_en": "People Counting", "slug_de": "personenzaehlung", "slug_en": "people-counting" },
+                { "name_de": "Anti‑Korrosion", "name_en": "Anti‑Corrosion", "slug_de": "anti-korrosion", "slug_en": "anti-corrosion" },
+                { "name_de": "Thermal Kameras", "name_en": "Thermal Cameras", "slug_de": "thermal-kameras", "slug_en": "thermal-cameras" },
+                { "name_de": "Kennzeichen Erkennung", "name_en": "License Plate Recognition", "slug_de": "kennzeichen-erkennung", "slug_en": "license-plate-recognition" },
+                { "name_de": "Menschen Erkennung", "name_en": "Human Detection", "slug_de": "menschen-erkennung", "slug_en": "human-detection" }
+              ]
+            },
+            { "name_de": "Encoder / Decoder", "name_en": "Encoders / Decoders", "slug_de": "encoder-decoder", "slug_en": "encoders-decoders" },
+            { "name_de": "Monitore / Videowalls", "name_en": "Monitors / Videowalls", "slug_de": "monitore-videowalls", "slug_en": "monitors-videowalls" },
+            { "name_de": "Haussteuerungen", "name_en": "Home Automation", "slug_de": "haussteuerungen", "slug_en": "home-automation" },
+            { "name_de": "Software", "name_en": "Software", "slug_de": "software", "slug_en": "software" },
+            {
+              "name_de": "Zubehör",
+              "name_en": "Accessories",
+              "slug_de": "zubehoer",
+              "slug_en": "accessories",
+              "children": [
+                { "name_de": "Brackets", "name_en": "Brackets", "slug_de": "brackets", "slug_en": "brackets" },
+                { "name_de": "Ersatzteile", "name_en": "Spare Parts", "slug_de": "ersatzteile", "slug_en": "spare-parts" },
+                { "name_de": "Gehäuse", "name_en": "Enclosures", "slug_de": "gehaeuse", "slug_en": "enclosures" },
+                { "name_de": "Keyboards", "name_en": "Keyboards", "slug_de": "keyboards", "slug_en": "keyboards" },
+                { "name_de": "Objektive", "name_en": "Lenses", "slug_de": "objektive", "slug_en": "lenses" },
+                { "name_de": "PoE – Power over Ethernet", "name_en": "PoE – Power over Ethernet", "slug_de": "poe-power-over-ethernet", "slug_en": "poe-power-over-ethernet" }
+              ]
+            },
+            { "name_de": "Alarmsysteme", "name_en": "Alarm Systems", "slug_de": "alarmsysteme", "slug_en": "alarm-systems" }
+          ]
+        },
+        { "name_de": "Neuheiten", "name_en": "New In", "slug_de": "neuheiten", "slug_en": "new" },
+        { "name_de": "Sale", "name_en": "Sale", "slug_de": "sale", "slug_en": "sale" },
+        { "name_de": "Bundles & Kits", "name_en": "Bundles & Kits", "slug_de": "bundles-kits", "slug_en": "bundles-kits" },
+        { "name_de": "Zubehör", "name_en": "Accessories", "slug_de": "zubehoer", "slug_en": "accessories" }
+      ]
+    },
+    {
+      "name_de": "Marken",
+      "name_en": "Brands",
+      "slug_de": "marken",
+      "slug_en": "brands",
+      "children": [
+        { "name_de": "LIGHTWIN", "name_en": "LIGHTWIN", "slug_de": "lightwin", "slug_en": "lightwin" },
+        { "name_de": "WIREWIN", "name_en": "WIREWIN", "slug_de": "wirewin", "slug_en": "wirewin" },
+        { "name_de": "SLIM", "name_en": "SLIM", "slug_de": "slim", "slug_en": "slim" },
+        { "name_de": "JETTING", "name_en": "JETTING", "slug_de": "jetting", "slug_en": "jetting" },
+        { "name_de": "JONARD TOOLS", "name_en": "JONARD TOOLS", "slug_de": "jonard-tools", "slug_en": "jonard-tools" },
+        { "name_de": "HIKVISION", "name_en": "HIKVISION", "slug_de": "hikvision", "slug_en": "hikvision" },
+        { "name_de": "UBIQUITI", "name_en": "UBIQUITI", "slug_de": "ubiquiti", "slug_en": "ubiquiti" },
+        { "name_de": "MIKROTIK", "name_en": "MIKROTIK", "slug_de": "mikrotik", "slug_en": "mikrotik" },
+        { "name_de": "TELTONIKA", "name_en": "TELTONIKA", "slug_de": "teltonika", "slug_en": "teltonika" },
+        { "name_de": "TP-LINK | OMADA", "name_en": "TP-LINK | OMADA", "slug_de": "tp-link-omada", "slug_en": "tp-link-omada" },
+        { "name_de": "AVIGILON", "name_en": "AVIGILON", "slug_de": "avigilon", "slug_en": "avigilon" },
+        { "name_de": "MOXA", "name_en": "MOXA", "slug_de": "moxa", "slug_en": "moxa" },
+        { "name_de": "REYEE", "name_en": "REYEE", "slug_de": "reyee", "slug_en": "reyee" },
+        { "name_de": "EXTREME", "name_en": "EXTREME", "slug_de": "extreme", "slug_en": "extreme" },
+        { "name_de": "PLANET", "name_en": "PLANET", "slug_de": "planet", "slug_en": "planet" },
+        { "name_de": "PATCHBOX", "name_en": "PATCHBOX", "slug_de": "patchbox", "slug_en": "patchbox" },
+        { "name_de": "BD ELEMENTS", "name_en": "BD ELEMENTS", "slug_de": "bd-elements", "slug_en": "bd-elements" },
+        { "name_de": "S+M", "name_en": "S+M", "slug_de": "s-plus-m", "slug_en": "s-plus-m" },
+        { "name_de": "AIRWIN", "name_en": "AIRWIN", "slug_de": "airwin", "slug_en": "airwin" },
+        { "name_de": "FELCO", "name_en": "FELCO", "slug_de": "felco", "slug_en": "felco" }
+      ]
+    },
+    {
+      "name_de": "Lösungen / Projekte",
+      "name_en": "Solutions / Projects",
+      "slug_de": "loesungen-projekte",
+      "slug_en": "solutions-projects",
+      "children": [
+        {
+          "name_de": "Nach Branche",
+          "name_en": "By Industry",
+          "slug_de": "nach-branche",
+          "slug_en": "by-industry",
+          "children": [
+            { "name_de": "Öffentliche Hand / Smart City", "name_en": "Public Sector / Smart City", "slug_de": "oeffentliche-hand-smart-city", "slug_en": "public-sector-smart-city" },
+            { "name_de": "Energie & Utilities", "name_en": "Energy & Utilities", "slug_de": "energie-utilities", "slug_en": "energy-utilities" },
+            { "name_de": "Verkehr & Transport", "name_en": "Transport & Mobility", "slug_de": "verkehr-transport", "slug_en": "transport-mobility" },
+            { "name_de": "Industrie & Produktion", "name_en": "Industry & Manufacturing", "slug_de": "industrie-produktion", "slug_en": "industry-manufacturing" },
+            { "name_de": "Bildung & Campus", "name_en": "Education & Campus", "slug_de": "bildung-campus", "slug_en": "education-campus" },
+            { "name_de": "Retail & Handel", "name_en": "Retail", "slug_de": "retail-handel", "slug_en": "retail" },
+            { "name_de": "Hospitality", "name_en": "Hospitality", "slug_de": "hospitality", "slug_en": "hospitality" }
+          ]
+        },
+        {
+          "name_de": "Nach Use Case",
+          "name_en": "By Use Case",
+          "slug_de": "nach-use-case",
+          "slug_en": "by-use-case",
+          "children": [
+            { "name_de": "Videoüberwachung (IP/CCTV)", "name_en": "Video Surveillance (IP/CCTV)", "slug_de": "videoueberwachung-ip-cctv", "slug_en": "video-surveillance-ip-cctv" },
+            { "name_de": "Kennzeichenerkennung (ANPR/LPR)", "name_en": "License Plate Recognition (ANPR/LPR)", "slug_de": "kennzeichenerkennung-anpr-lpr", "slug_en": "license-plate-recognition-anpr-lpr" },
+            { "name_de": "People Counting / Analytics", "name_en": "People Counting / Analytics", "slug_de": "people-counting-analytics", "slug_en": "people-counting-analytics" },
+            { "name_de": "Thermal Screening", "name_en": "Thermal Screening", "slug_de": "thermal-screening", "slug_en": "thermal-screening" },
+            { "name_de": "WLAN‑Campus (Indoor/Outdoor)", "name_en": "WLAN Campus (Indoor/Outdoor)", "slug_de": "wlan-campus", "slug_en": "wlan-campus" },
+            { "name_de": "Wireless Backhaul / Richtfunk", "name_en": "Wireless Backhaul / Microwave", "slug_de": "wireless-backhaul-richtfunk", "slug_en": "wireless-backhaul-microwave" },
+            { "name_de": "FTTx Rollout", "name_en": "FTTx Rollout", "slug_de": "fttx-rollout", "slug_en": "fttx-rollout" },
+            { "name_de": "Strukturierte Gebäudeverkabelung", "name_en": "Structured Building Cabling", "slug_de": "strukturierte-gebaeudeverkabelung", "slug_en": "structured-building-cabling" },
+            { "name_de": "Datacenter‑Switching", "name_en": "Datacenter Switching", "slug_de": "datacenter-switching", "slug_en": "datacenter-switching" },
+            { "name_de": "Industrial Ethernet & IIoT", "name_en": "Industrial Ethernet & IIoT", "slug_de": "industrial-ethernet-iiot", "slug_en": "industrial-ethernet-iiot" },
+            { "name_de": "Remote / Mobile Router (LTE/5G)", "name_en": "Remote / Mobile Router (LTE/5G)", "slug_de": "remote-mobile-router", "slug_en": "remote-mobile-router" },
+            { "name_de": "Intercom & VoIP‑Türstation", "name_en": "Intercom & VoIP Door Station", "slug_de": "intercom-voip-tuerstation", "slug_en": "intercom-voip-door-station" },
+            { "name_de": "PoE‑Infrastruktur (Long‑Reach/Ultra‑PoE)", "name_en": "PoE Infrastructure (Long‑Reach/Ultra‑PoE)", "slug_de": "poe-infrastruktur", "slug_en": "poe-infrastructure" },
+            { "name_de": "Edge‑Workstations für VMS/NVR", "name_en": "Edge Workstations for VMS/NVR", "slug_de": "edge-workstations-vms-nvr", "slug_en": "edge-workstations-vms-nvr" }
+          ]
+        },
+        {
+          "name_de": "Services",
+          "name_en": "Services",
+          "slug_de": "services",
+          "slug_en": "services",
+          "children": [
+            { "name_de": "Consulting", "name_en": "Consulting", "slug_de": "consulting", "slug_en": "consulting" },
+            { "name_de": "Planung & BOM", "name_en": "Planning & BOM", "slug_de": "planung-bom", "slug_en": "planning-bom" },
+            { "name_de": "Installation & Inbetriebnahme", "name_en": "Installation & Commissioning", "slug_de": "installation-inbetriebnahme", "slug_en": "installation-commissioning" },
+            { "name_de": "Wartung", "name_en": "Maintenance", "slug_de": "wartung", "slug_en": "maintenance" }
+          ]
+        }
+      ]
+    },
+    {
+      "name_de": "Business",
+      "name_en": "Business",
+      "slug_de": "business",
+      "slug_en": "business",
+      "children": [
+        { "name_de": "Schnellbestellung (Quick Order)", "name_en": "Quick Order", "slug_de": "schnellbestellung", "slug_en": "quick-order" },
+        { "name_de": "Angebotsanfrage (RFQ)", "name_en": "Request a Quote (RFQ)", "slug_de": "angebotsanfrage", "slug_en": "rfq" },
+        { "name_de": "Staffelpreise / Volume Pricing", "name_en": "Volume Pricing", "slug_de": "staffelpreise-volume-pricing", "slug_en": "volume-pricing" },
+        { "name_de": "Nachbestellen (Order History)", "name_en": "Reorder", "slug_de": "nachbestellen", "slug_en": "reorder" },
+        { "name_de": "Merklisten / Saved Lists", "name_en": "Saved Lists", "slug_de": "merklisten", "slug_en": "saved-lists" },
+        { "name_de": "Kunden‑Login", "name_en": "Customer Login", "slug_de": "kunden-login", "slug_en": "customer-login" },
+        { "name_de": "Integrationen (EDI/API)", "name_en": "Integrations (EDI/API)", "slug_de": "integrationen-edi-api", "slug_en": "integrations-edi-api" }
+      ]
+    },
+    {
+      "name_de": "Support",
+      "name_en": "Support",
+      "slug_de": "support",
+      "slug_en": "support",
+      "children": [
+        { "name_de": "Help Center / FAQ", "name_en": "Help Center / FAQ", "slug_de": "help-center-faq", "slug_en": "help-center-faq" },
+        { "name_de": "Downloads", "name_en": "Downloads", "slug_de": "downloads", "slug_en": "downloads" },
+        { "name_de": "RMA / Retouren", "name_en": "RMA / Returns", "slug_de": "rma-retouren", "slug_en": "rma-returns" },
+        { "name_de": "Garantie & Reparatur", "name_en": "Warranty & Repair", "slug_de": "garantie-reparatur", "slug_en": "warranty-repair" },
+        { "name_de": "Versand & Zahlung", "name_en": "Shipping & Payment", "slug_de": "versand-zahlung", "slug_en": "shipping-payment" },
+        { "name_de": "Kontakt", "name_en": "Contact", "slug_de": "kontakt", "slug_en": "contact" },
+        { "name_de": "Auftragsstatus", "name_en": "Order Tracking", "slug_de": "auftragsstatus", "slug_en": "order-tracking" }
+      ]
+    },
+    {
+      "name_de": "Unternehmen",
+      "name_en": "Company",
+      "slug_de": "unternehmen",
+      "slug_en": "company",
+      "children": [
+        { "name_de": "Über uns", "name_en": "About Us", "slug_de": "ueber-uns", "slug_en": "about-us" },
+        { "name_de": "Karriere", "name_en": "Careers", "slug_de": "karriere", "slug_en": "careers" },
+        { "name_de": "Nachhaltigkeit", "name_en": "Sustainability", "slug_de": "nachhaltigkeit", "slug_en": "sustainability" },
+        { "name_de": "Presse", "name_en": "Press", "slug_de": "presse", "slug_en": "press" },
+        { "name_de": "News / Blog", "name_en": "News / Blog", "slug_de": "news-blog", "slug_en": "news-blog" },
+        { "name_de": "Partner", "name_en": "Partners", "slug_de": "partner", "slug_en": "partners" }
+      ]
+    },
+    {
+      "name_de": "Ressourcen",
+      "name_en": "Resources",
+      "slug_de": "ressourcen",
+      "slug_en": "resources",
+      "children": [
+        { "name_de": "Knowledge Base", "name_en": "Knowledge Base", "slug_de": "knowledge-base", "slug_en": "knowledge-base" },
+        { "name_de": "Tutorials / Guides", "name_en": "Tutorials / Guides", "slug_de": "tutorials-guides", "slug_en": "tutorials-guides" },
+        { "name_de": "Webinare / Events", "name_en": "Webinars / Events", "slug_de": "webinare-events", "slug_en": "webinars-events" },
+        { "name_de": "Case Studies / Referenzen", "name_en": "Case Studies / References", "slug_de": "case-studies-referenzen", "slug_en": "case-studies-references" }
+      ]
+    }
+  ]
+}
+

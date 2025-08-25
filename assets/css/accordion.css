@@ -1,0 +1,128 @@
+/* TRIOTRONIK Flat Accordion */
+
+.accordion.tt-accordion {
+  --tt-acc-border: var(--tt-border);
+  --tt-acc-surface: var(--tt-surface, var(--tt-bg));
+  --tt-acc-muted: var(--tt-muted);
+  --tt-acc-text: var(--tt-text);
+  --tt-acc-indicator: var(--tt-accent);
+  --tt-acc-radius: 10px;
+
+  border: 1px solid var(--tt-acc-border);
+  border-radius: var(--tt-acc-radius);
+  background: var(--tt-acc-surface);
+  overflow: hidden;
+}
+
+/* Flush variant: remove outer border/radius, keep clean separators */
+.accordion.tt-accordion.tt-accordion-flush {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.accordion.tt-accordion.tt-accordion-flush .accordion-item {
+  background: transparent;
+  border-bottom: 1px solid var(--tt-acc-border);
+}
+.accordion.tt-accordion.tt-accordion-flush .accordion-item:last-child {
+  border-bottom: 0;
+}
+.accordion.tt-accordion.tt-accordion-flush .accordion-body {
+  background: transparent;
+}
+
+.tt-accordion .accordion-item {
+  border: 0;
+  border-bottom: 1px solid var(--tt-acc-border);
+}
+
+.tt-accordion .accordion-item:last-child {
+  border-bottom: 0;
+}
+
+/* Header button */
+.tt-accordion .accordion-button.tt-acc-button {
+  position: relative;
+  background: transparent;
+  color: var(--tt-acc-text);
+  box-shadow: none;
+  padding: 0.9rem 1rem 0.9rem calc(1rem + 6px);
+}
+
+/* Left accent bar for active headers */
+.tt-accordion .accordion-button.tt-acc-button::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--tt-acc-indicator);
+  border-radius: 0 2px 2px 0;
+  opacity: 0;
+  transform: scaleY(0.4);
+  transition: opacity 160ms ease, transform 160ms ease;
+}
+.tt-accordion .accordion-button.tt-acc-button:not(.collapsed)::before {
+  opacity: 1;
+  transform: scaleY(1);
+}
+
+/* Remove default caret */
+.tt-accordion .accordion-button.tt-acc-button::after {
+  display: none;
+}
+
+/* Hover/active */
+.tt-accordion .accordion-button.tt-acc-button:hover {
+  background: color-mix(in srgb, var(--tt-acc-text), transparent 95%);
+}
+
+.tt-accordion .accordion-button.tt-acc-button:not(.collapsed) {
+  color: var(--tt-acc-text);
+  background: color-mix(in srgb, var(--tt-acc-text), transparent 96%);
+  border-bottom: 1px solid var(--tt-acc-border);
+}
+
+/* Focus ring */
+.tt-accordion .accordion-button.tt-acc-button:focus {
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--tt-acc-indicator), transparent 70%);
+}
+
+/* Title + icon layout */
+.tt-acc-button .tt-acc-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+
+.tt-acc-button .tt-acc-icon {
+  margin-left: auto;
+  font-size: 1rem;
+  color: var(--tt-acc-muted);
+  transition: transform 180ms ease;
+}
+
+/* Rotate when expanded (button without .collapsed) */
+.tt-acc-button:not(.collapsed) .tt-acc-icon {
+  transform: rotate(180deg);
+  color: var(--tt-acc-text);
+}
+
+/* Body */
+.tt-accordion .accordion-body {
+  background: var(--tt-acc-surface);
+  color: var(--tt-acc-text);
+  padding: 1rem;
+}
+
+/* Density for small screens */
+@media (max-width: 576px) {
+  .tt-accordion .accordion-button.tt-acc-button {
+    padding: 0.8rem 0.875rem;
+  }
+  .tt-accordion .accordion-body {
+    padding: 0.875rem;
+  }
+}
+
